@@ -1,0 +1,1464 @@
+{
+ "_readme": "Source of truth for the wiki. Each entry has 'layers'; a layer shows once the reader reaches the passage containing its 'cue' (exact phrase from chapter 'ch'). Keep layers limited to what the text has revealed AT the cue. Run `python3 tools/build.py` after editing. 'pron' = display respelling; 'say' = what the narrator voice is fed.",
+ "chapters": {
+  "1": {
+   "summary": "Neil Chapman, Head Hunter of the Wolfblades, chases an Archdemon called Blackhound through the snowy forest to HQ, fights it with help from the gate guard Pierce, and kills it. His boss, Alexander Martins, retires and names a young redheaded orphan, Oliver Quinn, as the next Head Hunter."
+  },
+  "2": {
+   "summary": "Neil takes Oliver to Treal to find out who is kidnapping townspeople. Pickett, a scout, suspects a Shapeshifter. After a Reaper ambush, a huge bird snatches Neil, and the Shapeshifter takes Oliver, with Pickett following and being stabbed. The chapter ends with the mayor revealed as the Shapeshifter."
+  },
+  "3": {
+   "summary": "Neil finds the cave and kills the Shapeshifter with Oliver’s help. Pickett survives. Hawthorne Carnell, Neil’s former best friend, now sacrifices people for a demon, appears and escapes with a Travel Orb. Neil tells Oliver the story. A new mission arrives, a blizzard in Erikton."
+  },
+  "4": {
+   "summary": "Neil sees a silhouette in his room and starts hearing a voice in his mind. Oliver gets a bow from Winny, and in Erikton Oliver shoots down a Storm Orb. At the gate Neil shares a private password with Pierce. Neil suspects that the Storm Orb and Blackhound are connected to Hawthorne."
+  },
+  "5": {
+   "summary": "Neil writes to Gunther, then rides to Alextown to hunt an Archdemon called Cupid, only to find no demon. On the way back the Archdemon Ronin ambushes them, hired to kill him. Hawthorne reports to Tom Foolery, who plans an attack on “tomorrow.” Ronin chokes Neil and survives being destroyed."
+  },
+  "6": {
+   "summary": "A flashback shows Neil fighting a metal demon outside Cambria five years ago. Neil survives because Oliver blasted Ronin with an arrow of unknown explosive magic. In Tarasville, Pierce tells them that hundreds of demons wiped out the HQ and that Tom Foolery led them."
+  }
+ },
+ "entries": [
+  {
+   "id": "neil",
+   "name": "Neil Chapman",
+   "type": "character",
+   "aliases": [
+    "Neil Chapman",
+    "Neil",
+    "Mr. Chapman",
+    "Chapman"
+   ],
+   "pron": "NEEL CHAP-man",
+   "see": [
+    "oliver",
+    "chione",
+    "hawthorne",
+    "wolfblades"
+   ],
+   "layers": [
+    {
+     "ch": 1,
+     "cue": "I’m approaching my tenth year as the Head Hunter",
+     "text": "The narrator. Head Hunter of the Wolfblades for almost ten years. He took the title at sixteen. His grandmother was Mexico’s Head Hunter, and he wants to live up to her legacy."
+    },
+    {
+     "ch": 1,
+     "cue": "The cyan Channeling Stone in the crossguard",
+     "text": "Fights with a light silver sword with a cyan Channeling Stone in the crossguard, which lets him make ice."
+    },
+    {
+     "ch": 1,
+     "cue": "Neil Chapman, I’m the Head",
+     "text": "Blunt and reclusive. Doesn’t like socializing and keeps people at arm’s length."
+    },
+    {
+     "ch": 2,
+     "cue": "Look, I don’t like talking about stuff like that",
+     "text": "Both his parents were Wolfblades who died when he was a baby, and he doesn’t like to talk about them. His mentor, the previous Head Hunter, was Pedro Alvarez."
+    },
+    {
+     "ch": 4,
+     "cue": "All public places have a legal requirement",
+     "text": "Raised in a Wolfblade orphanage. Refuses payment for missions. Wolfblades are served for free in public places, so he has no use for money. Most orphans end up in the ranks because quitting leaves them with nothing."
+    },
+    {
+     "ch": 3,
+     "cue": "Hawthorne Carnell of all people",
+     "text": "Was best friends with Hawthorne Carnell as an orphan, and was trained alongside him by Pedro Alvarez."
+    },
+    {
+     "ch": 4,
+     "cue": "I haven’t seen those illusions in a while",
+     "text": "Kept awake by thoughts of Hawthorne and of the disaster ten years ago. Sees a human-shaped silhouette in his room that vanishes when he checks."
+    },
+    {
+     "ch": 4,
+     "cue": "Dodge to the side, now.",
+     "text": "Has begun hearing a commanding voice in his head that tells him how to dodge. He puts it down to danger sense."
+    },
+    {
+     "ch": 5,
+     "cue": "After signing my letter",
+     "text": "As of Vendetta he writes to Gunther Sturm, the Head Hunter of the German Wolfblades, and is teaching Oliver for his own coming promotion to boss."
+    },
+    {
+     "ch": 6,
+     "cue": "Five years ago, there was a report",
+     "text": "Years earlier he fought a metal Archdemon outside Cambria, chose not to check that it had died, and has blamed himself for the consequences since."
+    }
+   ]
+  },
+  {
+   "id": "oliver",
+   "name": "Oliver Quinn",
+   "type": "character",
+   "aliases": [
+    "Oliver Quinn",
+    "Oliver"
+   ],
+   "pron": "OL-ih-ver KWIN",
+   "see": [
+    "neil",
+    "alexander",
+    "channeling-stone"
+   ],
+   "layers": [
+    {
+     "ch": 1,
+     "cue": "My name is Oliver. Oliver Quinn",
+     "text": "A young, redheaded orphan and fan of Neil. Alexander has chosen him, with no hunting experience, to become the next Head Hunter."
+    },
+    {
+     "ch": 2,
+     "cue": "I noticed Oliver sitting all by himself",
+     "text": "On his first day away from the orphanage mess hall. Polite, anxious, scrawny and freckled, and says “ma’am” and “Mr. Neil.” Doesn’t want to be Head Hunter yet."
+    },
+    {
+     "ch": 2,
+     "cue": "What’s its name?",
+     "text": "Cheers up on the walk to Treal. Names Neil’s sword with him, jokes around, and says he’d rather use a bow than a sword. Took archery at the orphanage."
+    },
+    {
+     "ch": 3,
+     "cue": "he had managed to get ahold of Pickett’s sword",
+     "text": "Under pressure he frees himself and faces the Shapeshifter with a sword. Afterwards he tells Neil he’ll help him however he can."
+    },
+    {
+     "ch": 4,
+     "cue": "As it turns out, Oliver is incredibly good with a bow",
+     "text": "A superb archer: bullseyes at 30 yards and the inner circle at 50. Winny gives him a bow and a dagger. He thinks about the fact that demons are humans remade by magic, but accepts the job. His promise: “Oliver Quinn guarantee!”"
+    },
+    {
+     "ch": 4,
+     "cue": "Shoot it down!",
+     "text": "Kills his first demon, a Storm Orb, with a single arrow."
+    },
+    {
+     "ch": 6,
+     "cue": "I defeated her, with magic",
+     "text": "He says he drove Ronin off with an exploding arrow, even though he has no Channeling Stone and shouldn’t be able to use magic. Neil can’t name the kind of magic."
+    }
+   ]
+  },
+  {
+   "id": "pierce",
+   "name": "Pierce McMason",
+   "type": "character",
+   "aliases": [
+    "Pierce McMason",
+    "Pierce"
+   ],
+   "pron": "PEERS mik-MASS-un",
+   "say": "Peers mick-mass-un",
+   "see": [
+    "wolfblade-hq",
+    "neil"
+   ],
+   "layers": [
+    {
+     "ch": 1,
+     "cue": "the face of Pierce McMason",
+     "text": "A tall, overweight man with a southern accent who guards the HQ gate. Greasy black hair, a stubbled chin, tired eyes, and a jacket that always has another tear in it. He distracted Blackhound from a window, to Neil’s annoyance."
+    },
+    {
+     "ch": 2,
+     "cue": "I should say something",
+     "text": "Neil’s only remaining friend among the hunters, and mostly he criticizes Neil. Neil and Pierce have a private gesture they use as a password at the gate. Alexander took him in as an orphan."
+    },
+    {
+     "ch": 6,
+     "cue": "the man who stood in the doorway",
+     "text": "Escapes from HQ wounded and tells Neil the HQ was attacked that morning."
+    }
+   ]
+  },
+  {
+   "id": "alexander",
+   "name": "Alexander Martins",
+   "type": "character",
+   "aliases": [
+    "Alexander Martins",
+    "Alexander",
+    "the boss",
+    "Boss"
+   ],
+   "pron": "al-ig-ZAN-der MAR-tinz",
+   "see": [
+    "neil",
+    "oliver"
+   ],
+   "layers": [
+    {
+     "ch": 1,
+     "cue": "for our boss: Alexander Martins",
+     "text": "The Wolfblades’ boss. Mid-60s, bald, with a gray beard covering most of his face. He is retiring and wants Neil to take over from him."
+    },
+    {
+     "ch": 1,
+     "cue": "he’s taking your place because you’re taking my place",
+     "text": "Has picked Oliver as Neil’s replacement. Neil will become boss."
+    },
+    {
+     "ch": 5,
+     "cue": "Alexander has retired",
+     "text": "Retired; the letter says leadership passed to Neil."
+    }
+   ]
+  },
+  {
+   "id": "danielle",
+   "name": "Danielle Muzimu",
+   "type": "character",
+   "aliases": [
+    "Danielle Muzimu",
+    "Danielle"
+   ],
+   "pron": "dan-YEL moo-ZEE-moo",
+   "say": "Dan-yell Moo-zee-moo",
+   "see": [
+    "witches",
+    "pierce"
+   ],
+   "layers": [
+    {
+     "ch": 1,
+     "cue": "Danielle Muzimu",
+     "text": "A witch in her late 40s, older than most Wolfblades. Stout, kind and quiet, with a knowing smile. Dresses casually in a cardigan. Her magic can’t heal, but she tells Neil to see a witch who can, and to go easier on Pierce."
+    }
+   ]
+  },
+  {
+   "id": "hawthorne",
+   "name": "Hawthorne Carnell",
+   "type": "character",
+   "aliases": [
+    "Hawthorne Carnell",
+    "Hawthorne"
+   ],
+   "pron": "HAW-thorn kar-NELL",
+   "say": "Haw-thorn Car-nell",
+   "see": [
+    "neil",
+    "tom-foolery",
+    "travel-orb",
+    "pedro"
+   ],
+   "layers": [
+    {
+     "ch": 3,
+     "cue": "still gripping the hilt of my sheathed sword",
+     "text": "Tall, with dark brown skin, a thick beard, and dark locks past his shoulders. Warm green eyes. He was one of Pedro Alvarez’s two apprentices and is nearly as good with a sword as Neil."
+    },
+    {
+     "ch": 3,
+     "cue": "You were the one the Shapeshifter was waiting for",
+     "text": "The man the Shapeshifter was waiting for. Neil believes he is behind the abducted townspeople and that he offers Neil a place beside him."
+    },
+    {
+     "ch": 3,
+     "cue": "He and I used to be best friends",
+     "text": "Neil’s best friend as a child in the orphanage. Like Neil, he lost his parents as a baby. He was corrupted on a mission."
+    },
+    {
+     "ch": 3,
+     "cue": "A trickster demon who called himself Tom Foolery",
+     "text": "Corrupted by Tom Foolery. Since then he has worked for Foolery’s demons and ritually sacrificed humans. He says it is more complicated and that Neil will one day understand."
+    },
+    {
+     "ch": 3,
+     "cue": "Hawthorne threw the Travel Orb",
+     "text": "Escapes by crushing a Travel Orb."
+    },
+    {
+     "ch": 5,
+     "cue": "Hawthorne Carnell stood before a small",
+     "text": "In Vendetta we see him report to Tom Foolery, which Neil doesn’t witness. He has arranged Ronin’s ambush and told her not to hurt the redheaded boy. He is wary of Foolery’s plans."
+    }
+   ]
+  },
+  {
+   "id": "winny",
+   "name": "Winifred Cole",
+   "type": "character",
+   "aliases": [
+    "Winifred Cole",
+    "Winny"
+   ],
+   "pron": "WIN-ih-fred KOLE",
+   "see": [
+    "wolfblade-hq"
+   ],
+   "layers": [
+    {
+     "ch": 4,
+     "cue": "The Wolfblade blacksmiths are a bit",
+     "text": "Head of the HQ’s blacksmiths. Short, soot-covered, dark red hair, gruff but friendly. She is a little older than Neil, who once had a crush on her. Calls him “Corny.”"
+    }
+   ]
+  },
+  {
+   "id": "pickett",
+   "name": "Pickett Nelson",
+   "type": "character",
+   "aliases": [
+    "Pickett Nelson",
+    "Pickett"
+   ],
+   "pron": "PIK-it NEL-sun",
+   "see": [
+    "treal",
+    "shapeshifter"
+   ],
+   "layers": [
+    {
+     "ch": 2,
+     "cue": "The man introduced himself as one of Treal",
+     "text": "A lanky scout in Treal with dirty blonde hair and a long nose. Nervous. His theory was that a Shapeshifter was behind the disappearances."
+    },
+    {
+     "ch": 3,
+     "cue": "Pickett was rushed into the hospital",
+     "text": "Stabbed by the Shapeshifter after he tried to fight it alone, and survives. He will be out of work for a while."
+    }
+   ]
+  },
+  {
+   "id": "feseman",
+   "name": "Sal Feseman",
+   "type": "character",
+   "aliases": [
+    "Sal Feseman",
+    "Feseman",
+    "the mayor"
+   ],
+   "pron": "FESS-uh-man",
+   "see": [
+    "shapeshifter",
+    "treal"
+   ],
+   "layers": [
+    {
+     "ch": 2,
+     "cue": "something broke into an unfortunate",
+     "text": "Treal’s mayor. After a kidnapping he put the whole town on emergency lockdown."
+    },
+    {
+     "ch": 2,
+     "cue": "I’ve met the mayor a couple times before",
+     "text": "A nervous, red-faced man, three years in office after the last mayor was killed by a Chimera. Neil tests him; he has a bandaged left hand."
+    },
+    {
+     "ch": 2,
+     "cue": "Mayor Sal Feseman, looking back at me",
+     "text": "The Shapeshifter had replaced him, and the real Feseman’s fate isn’t shown. In Treal the vice mayor is taking over."
+    }
+   ]
+  },
+  {
+   "id": "percy",
+   "name": "Percy Gordon",
+   "type": "character",
+   "aliases": [
+    "Percy Gordon",
+    "Percy"
+   ],
+   "pron": "PER-see GOR-dun",
+   "see": [
+    "erikton",
+    "wolfblade-hq"
+   ],
+   "layers": [
+    {
+     "ch": 3,
+     "cue": "Oh, the name’s Percy Gordon",
+     "text": "A new recruit from Erikton on gate duty. Wide eyes, jet black hair, pale, and strangely awkward. Neil finds him irritating."
+    },
+    {
+     "ch": 5,
+     "cue": "It was actually Percy who urged me",
+     "text": "Pushed Neil to go after Cupid as a test for Oliver."
+    }
+   ]
+  },
+  {
+   "id": "pedro",
+   "name": "Pedro Alvarez",
+   "type": "character",
+   "aliases": [
+    "Pedro Alvarez",
+    "Pedro"
+   ],
+   "pron": "PEH-dro al-VAH-rez",
+   "see": [
+    "neil",
+    "hawthorne"
+   ],
+   "layers": [
+    {
+     "ch": 2,
+     "cue": "Pedro Alvarez in school",
+     "text": "The Head Hunter before Neil. Neil says he was nice and taught him everything he knows."
+    },
+    {
+     "ch": 3,
+     "cue": "best swordsman in the Colonies",
+     "text": "Said to be the best swordsman in the Colonies. In his 50s, he picked two orphans as apprentices: Neil and Hawthorne. He was killed on the same mission where Hawthorne was corrupted."
+    }
+   ]
+  },
+  {
+   "id": "gunther",
+   "name": "Gunther Sturm",
+   "type": "character",
+   "aliases": [
+    "Gunther Sturm",
+    "Gunther"
+   ],
+   "pron": "GOON-ther SHTURM",
+   "say": "Goon-ther Shturm",
+   "see": [
+    "neil",
+    "rexicov"
+   ],
+   "layers": [
+    {
+     "ch": 5,
+     "cue": "To my dear friend, Gunther",
+     "text": "Head Hunter of the German Wolfblades and a friend of Neil’s. They met long ago when Neil fought off an invading demon army, and they swap letters when they can."
+    }
+   ]
+  },
+  {
+   "id": "gloria",
+   "name": "Gloria",
+   "type": "character",
+   "aliases": [
+    "Gloria"
+   ],
+   "see": [
+    "neil"
+   ],
+   "layers": [
+    {
+     "ch": 5,
+     "cue": "I call her Gloria after my grandmother",
+     "text": "A dark gray mare with white speckles. Neil’s favorite of the HQ’s few horses; he named her after his grandmother, Gloria Estrella."
+    }
+   ]
+  },
+  {
+   "id": "zachariah",
+   "name": "Zachariah Treal",
+   "type": "character",
+   "aliases": [
+    "Zachariah Treal",
+    "Zachariah"
+   ],
+   "pron": "zak-uh-RYE-uh TREE-ul",
+   "see": [
+    "treal"
+   ],
+   "layers": [
+    {
+     "ch": 2,
+     "cue": "The town was named after Zachariah Treal",
+     "text": "Protected a group of pilgrims from the demon Hades, and the town grew where he drove it off. A statue of him on horseback stands in the town square."
+    }
+   ]
+  },
+  {
+   "id": "blackhound",
+   "name": "Blackhound",
+   "type": "demon",
+   "aliases": [
+    "Blackhound",
+    "the Blackhound"
+   ],
+   "pron": "BLAK-hownd",
+   "see": [
+    "archdemon",
+    "neil"
+   ],
+   "layers": [
+    {
+     "ch": 1,
+     "cue": "it was earlier today that I got a call",
+     "text": "Named by scouts in Erikton. A huge demon with a shaggy black mane that killed three Wolfblades and was following a path toward the HQ."
+    },
+    {
+     "ch": 1,
+     "cue": "I have a hunch",
+     "text": "About fourteen feet tall, with black fur and red eyes. It is smarter than expected, and Neil suspects that it was acting for something bigger. Neil kills it at the end of the chapter."
+    }
+   ]
+  },
+  {
+   "id": "archdemon",
+   "name": "Archdemons",
+   "type": "demon",
+   "aliases": [
+    "Archdemon",
+    "Archdemons",
+    "Arch",
+    "Arches",
+    "Arch demon"
+   ],
+   "see": [
+    "bounty-board",
+    "skeleton-god",
+    "white-death",
+    "magic"
+   ],
+   "layers": [
+    {
+     "ch": 1,
+     "cue": "Blackhound is an Archdemon",
+     "text": "Rare, powerful, and intelligent demons. Hunters of lower rank aren’t supposed to fight them."
+    },
+    {
+     "ch": 3,
+     "cue": "Archdemons are a strange variety",
+     "text": "According to old scientists, demons are born from people three days after death, from the magic that sleeps in everyone. An Archdemon is a person with so much magic that they become a unique, intelligent demon. Ordinary demons belong to species."
+    },
+    {
+     "ch": 3,
+     "cue": "Ronin, The Marksman",
+     "text": "The bounty board at HQ lists the active Archdemons. Neil lists a few of the best known: the Skeleton God and the White Death at the top, plus Tom Foolery."
+    }
+   ]
+  },
+  {
+   "id": "shapeshifter",
+   "name": "Shapeshifters",
+   "type": "demon",
+   "aliases": [
+    "Shapeshifter",
+    "Shapeshifters",
+    "Shifter",
+    "Shifters"
+   ],
+   "see": [
+    "feseman",
+    "pickett"
+   ],
+   "layers": [
+    {
+     "ch": 2,
+     "cue": "my leading theory of this whole situation",
+     "text": "Demons that can mimic people and animals. Their true form is very strong. The test for one is to cut yourself: wounding the skin forces it back to its true form."
+    },
+    {
+     "ch": 2,
+     "cue": "I took a second to get my bearings",
+     "text": "The one in Treal is an upright, black, cockroach-like creature with tiger or bear legs, long furry arms with four red claws, and a turtle shell. It pretends to be Mayor Feseman, though an actual Shapeshifter couldn’t be known before that."
+    },
+    {
+     "ch": 3,
+     "cue": "it started to change shape",
+     "text": "Its stomach is the weak point and the shell is nearly unbreakable. It died when Neil cut through its core mid-transformation, and it crumbled to dust. It said it served no one and spoke of an agenda."
+    }
+   ]
+  },
+  {
+   "id": "reaper",
+   "name": "Reaper",
+   "type": "demon",
+   "aliases": [
+    "Reaper",
+    "Reapers"
+   ],
+   "see": [
+    "treal"
+   ],
+   "layers": [
+    {
+     "ch": 2,
+     "cue": "It was a Reaper",
+     "text": "Tall, gray, bald demons with scythes for hands. Normally they live in underground groups, so a lone one in the Treal scout center was unusual."
+    }
+   ]
+  },
+  {
+   "id": "storm-orb",
+   "name": "Storm Orb",
+   "type": "demon",
+   "aliases": [
+    "Storm Orb",
+    "Storm Orbs"
+   ],
+   "see": [
+    "erikton",
+    "oliver"
+   ],
+   "layers": [
+    {
+     "ch": 4,
+     "cue": "Storm Orb",
+     "text": "The hunters’ informal name for a large floating demon like a smooth sphere. It controls weather and fires beams of magic from one eye. Its carapace explodes when it dies, so it must be killed away from buildings."
+    },
+    {
+     "ch": 4,
+     "cue": "I created a small ice pillar",
+     "text": "The one in Erikton made a blizzard and fired ice beams. Neil launched it into the sky with an ice pillar and Oliver shot it down."
+    }
+   ]
+  },
+  {
+   "id": "devil-ants",
+   "name": "Devil Ants",
+   "type": "demon",
+   "aliases": [
+    "Devil Ant",
+    "Devil Ants"
+   ],
+   "see": [
+    "archdemon"
+   ],
+   "layers": [
+    {
+     "ch": 3,
+     "cue": "Most demons are part of various",
+     "text": "A species of wolf-sized ant demons that appear in warm weather and attack in colonies. Neil hates fighting them."
+    }
+   ]
+  },
+  {
+   "id": "skeleton-god",
+   "name": "The Skeleton God",
+   "type": "demon",
+   "aliases": [
+    "Skeleton God",
+    "the Skeleton God"
+   ],
+   "see": [
+    "archdemon",
+    "white-death"
+   ],
+   "layers": [
+    {
+     "ch": 3,
+     "cue": "particular interest in the Skeleton God",
+     "text": "The oldest living demon. Thought to have been mistaken for an angry god."
+    }
+   ]
+  },
+  {
+   "id": "white-death",
+   "name": "The White Death",
+   "type": "demon",
+   "aliases": [
+    "White Death",
+    "the White Death"
+   ],
+   "see": [
+    "archdemon",
+    "skeleton-god"
+   ],
+   "layers": [
+    {
+     "ch": 3,
+     "cue": "He scares you more than the White Death",
+     "text": "Called the deadliest demon of all; Neil says he’d be incinerated before he could be afraid."
+    }
+   ]
+  },
+  {
+   "id": "hades",
+   "name": "Hades",
+   "type": "demon",
+   "aliases": [
+    "Hades"
+   ],
+   "see": [
+    "zachariah",
+    "neil"
+   ],
+   "layers": [
+    {
+     "ch": 2,
+     "cue": "a demon we called Hades",
+     "text": "Drove pilgrims to Treal’s site before Zachariah Treal beat it."
+    },
+    {
+     "ch": 3,
+     "cue": "Hades scares me the most",
+     "text": "Neil killed it about six years ago with help, and still had nightmares afterward. It is the demon that scares him most."
+    }
+   ]
+  },
+  {
+   "id": "rexicov",
+   "name": "Rexicov",
+   "type": "demon",
+   "aliases": [
+    "Rexicov"
+   ],
+   "pron": "REK-sih-kov",
+   "see": [
+    "gunther",
+    "united-colonies"
+   ],
+   "layers": [
+    {
+     "ch": 3,
+     "cue": "the Umibozu, Rexicov",
+     "text": "An Archdemon who commands a reptilian army, mostly in Europe."
+    },
+    {
+     "ch": 5,
+     "cue": "Rexicov and his army",
+     "text": "Tried to claim the United Colonies years ago, leading to the fight where Neil met Gunther. His army is mostly Reptilians, who follow him because he looks like one."
+    }
+   ]
+  },
+  {
+   "id": "tom-foolery",
+   "name": "Tom Foolery",
+   "type": "demon",
+   "aliases": [
+    "Tom Foolery",
+    "Foolery",
+    "Tom"
+   ],
+   "pron": "TOM FOOL-er-ee",
+   "see": [
+    "hawthorne",
+    "jawman",
+    "pierce"
+   ],
+   "layers": [
+    {
+     "ch": 3,
+     "cue": "A trickster demon who called himself Tom Foolery",
+     "text": "A trickster Archdemon who corrupted Hawthorne. The cheerful name is “a twisted joke.” Neil believed he had died along with Pedro, in what looked like a magical bomb, and he remembers only his big white smile. He once claimed the United Colonies as his territory."
+    },
+    {
+     "ch": 5,
+     "cue": "“Golly, who do you think I am",
+     "text": "Alive, and speaking to Hawthorne in a cottage of orange-and-purple stone. Cheerful, polite, and theatrical, with a smile and an unseen eye. He calls the plan his “paradise,” says he has contingencies for his contingencies, and says the attack is “tomorrow.”"
+    },
+    {
+     "ch": 6,
+     "cue": "It was Tom Foolery.",
+     "text": "Pierce says Foolery led the attack on the HQ. Neil saw him explode ten years ago and doesn’t see how he survived."
+    }
+   ]
+  },
+  {
+   "id": "jawman",
+   "name": "Jawman",
+   "type": "demon",
+   "aliases": [
+    "Jawman"
+   ],
+   "pron": "JAW-man",
+   "see": [
+    "tom-foolery"
+   ],
+   "layers": [
+    {
+     "ch": 5,
+     "cue": "Jawman! Who is it?",
+     "text": "An Archdemon who stands guard at Foolery’s cottage and wears a purple suit. Large and scaly with no eyes, ears or nose and a huge toothy mouth. Hawthorne mocks him. Foolery calls him chatterface."
+    }
+   ]
+  },
+  {
+   "id": "ronin",
+   "name": "Ronin",
+   "type": "demon",
+   "aliases": [
+    "Ronin",
+    "Tsurugi Akamatsu",
+    "Tsurugi",
+    "Tsu"
+   ],
+   "pron": "ROH-nin",
+   "say": "Roh-nin",
+   "see": [
+    "neil",
+    "hawthorne",
+    "oliver"
+   ],
+   "layers": [
+    {
+     "ch": 3,
+     "cue": "Ronin, The Marksman",
+     "text": "Listed on the bounty board at HQ."
+    },
+    {
+     "ch": 5,
+     "cue": "The being that stood before us",
+     "text": "An eight-foot Archdemon made of melted swords with a gladiator’s breastplate, a beaked face and a claymore. She was a Wolfblade swordswoman, and Neil fought her about five years ago. She hates being called Ronin and says it isn’t her name."
+    },
+    {
+     "ch": 5,
+     "cue": "As a human, my name was Tsurugi",
+     "text": "Her name as a human was Tsurugi Akamatsu, and she was a famed hunter. She hunts swordsmen to grow stronger. Hired to kill Neil, she can reform her body from broken pieces."
+    },
+    {
+     "ch": 6,
+     "cue": "I defeated her, with magic",
+     "text": "In flashback she is the demon from the Cambria forest that chased a girl, which Neil believed he had killed. She reappeared months later as Ronin."
+    }
+   ]
+  },
+  {
+   "id": "cupid",
+   "name": "Cupid",
+   "type": "demon",
+   "aliases": [
+    "Cupid"
+   ],
+   "see": [
+    "bounty-board",
+    "alextown"
+   ],
+   "layers": [
+    {
+     "ch": 3,
+     "cue": "Ronin, The Marksman",
+     "text": "On the bounty board."
+    },
+    {
+     "ch": 5,
+     "cue": "Cupid, as described by its poster",
+     "text": "Described as a giant floating heart that specializes in ranged attacks. The reports of it in Alextown turn out to be false."
+    }
+   ]
+  },
+  {
+   "id": "wolfblade-hq",
+   "name": "Wolfblade HQ",
+   "type": "place",
+   "aliases": [
+    "HQ",
+    "Wolfblade HQ",
+    "Wolfblade headquarters",
+    "the HQ",
+    "headquarters"
+   ],
+   "see": [
+    "wolfblades",
+    "orphanage"
+   ],
+   "layers": [
+    {
+     "ch": 1,
+     "cue": "Wolfblade headquarters",
+     "text": "A walled fort deep in an oak-and-maple forest. Its fighters aren’t as developed or skilled as some other branches, which get more support."
+    },
+    {
+     "ch": 1,
+     "cue": "Within the walls surrounding our HQ",
+     "text": "Inside the walls: a central building with dorms, mess hall and the boss’s office, plus a school and orphanage to the east for about 30 kids. Many of those who live here are orphans or children of Wolfblades."
+    },
+    {
+     "ch": 3,
+     "cue": "Once we made it back to the Wolfblade HQ",
+     "text": "Hunters take turns guarding the gate and it needs a weekly password, “Bull Island.” There is a bounty board by the main building."
+    },
+    {
+     "ch": 4,
+     "cue": "The armory was by the side of the main building",
+     "text": "Has an armory with a smithy, a firing range at the wall, and a back room full of weapons and steel armor for high-ranking hunters."
+    }
+   ]
+  },
+  {
+   "id": "treal",
+   "name": "Treal",
+   "type": "place",
+   "aliases": [
+    "Treal"
+   ],
+   "pron": "TREE-ul",
+   "see": [
+    "zachariah",
+    "feseman"
+   ],
+   "layers": [
+    {
+     "ch": 2,
+     "cue": "one of our scouts in Treal",
+     "text": "A town near HQ where scouts report mysterious disappearances."
+    },
+    {
+     "ch": 2,
+     "cue": "Treal isn’t very far from the HQ",
+     "text": "A quaint walled brick town about an hour on foot from HQ, in the forest. Prone to attacks by small demons. Grateful to the Wolfblades for taking in the people they rescue."
+    },
+    {
+     "ch": 2,
+     "cue": "The town was named after Zachariah Treal",
+     "text": "Named for Zachariah Treal. Its main street has iron lamps, a town hall, and a scout center."
+    }
+   ]
+  },
+  {
+   "id": "erikton",
+   "name": "Erikton",
+   "type": "place",
+   "aliases": [
+    "Erikton"
+   ],
+   "pron": "AIR-ik-tun",
+   "see": [
+    "storm-orb",
+    "percy"
+   ],
+   "layers": [
+    {
+     "ch": 1,
+     "cue": "our scouts in the town of Erikton",
+     "text": "A town near HQ where scouts first reported Blackhound."
+    },
+    {
+     "ch": 4,
+     "cue": "Erikton is a much larger town than Treal",
+     "text": "Larger than Treal and in an open field closer to HQ. Hunters are stationed there at an outpost. Raided often by demons. A strange blizzard has trapped it."
+    }
+   ]
+  },
+  {
+   "id": "alextown",
+   "name": "Alextown",
+   "type": "place",
+   "aliases": [
+    "Alextown"
+   ],
+   "see": [
+    "rexicov",
+    "united-colonies"
+   ],
+   "layers": [
+    {
+     "ch": 5,
+     "cue": "the city of Alextown",
+     "text": "A busy city west of HQ, a few days’ ride away, with brick streets, carriages, cars, and tall buildings. Its people are wary of Wolfblades."
+    }
+   ]
+  },
+  {
+   "id": "alcuin",
+   "name": "Alcuin",
+   "type": "place",
+   "aliases": [
+    "Alcuin"
+   ],
+   "pron": "AL-kwin",
+   "say": "Al-kwin",
+   "see": [
+    "united-colonies",
+    "high-council"
+   ],
+   "layers": [
+    {
+     "ch": 5,
+     "cue": "Alcuin, the capital city",
+     "text": "Capital of the United Colonies. Neil thinks its Wolfblades are lazy and money-hungry because they serve the Regional Council directly."
+    }
+   ]
+  },
+  {
+   "id": "charlemagne",
+   "name": "Charlemagne",
+   "type": "place",
+   "aliases": [
+    "Charlemagne",
+    "World Capital"
+   ],
+   "pron": "SHAR-luh-mayn",
+   "say": "Shar-luh-mane",
+   "see": [
+    "high-council",
+    "united-colonies"
+   ],
+   "layers": [
+    {
+     "ch": 1,
+     "cue": "the major base of operations",
+     "text": "The World Capital, around a thousand years old. Most Wolfblade branches in Europe, Asia and Africa were founded soon after. It sends out explorers and supports its branches."
+    },
+    {
+     "ch": 5,
+     "cue": "when Charlemagne was set up",
+     "text": "When it was founded, nearly every country gave up its sovereignty to the High Council that rules it."
+    }
+   ]
+  },
+  {
+   "id": "united-colonies",
+   "name": "United Colonies",
+   "type": "place",
+   "aliases": [
+    "United Colonies",
+    "Colonies",
+    "Colonial",
+    "Colonials"
+   ],
+   "see": [
+    "charlemagne",
+    "high-council",
+    "alcuin"
+   ],
+   "layers": [
+    {
+     "ch": 1,
+     "cue": "the United Colonies were founded",
+     "text": "The colonized northeast of America, founded about 400 years ago. Explorers from Charlemagne agreed with the native tribes, who have powerful magic, that everything east of the Mississippi would go to the Colonials. About 75 percent of America is demon territory or native land."
+    },
+    {
+     "ch": 5,
+     "cue": "I can say from experience that the Wolfblades",
+     "text": "Governed by a Regional Council under the High Council."
+    }
+   ]
+  },
+  {
+   "id": "mexico",
+   "name": "Mexico",
+   "type": "place",
+   "aliases": [
+    "Mexico"
+   ],
+   "see": [
+    "neil"
+   ],
+   "layers": [
+    {
+     "ch": 1,
+     "cue": "Mexico down south",
+     "text": "A separate country south of the Colonies."
+    },
+    {
+     "ch": 1,
+     "cue": "My grandmother was Mexico’s Head Hunter",
+     "text": "Neil’s grandmother was its Head Hunter, and a living legend."
+    }
+   ]
+  },
+  {
+   "id": "tarasville",
+   "name": "Tarasville",
+   "type": "place",
+   "aliases": [
+    "Tarasville"
+   ],
+   "pron": "TAIR-uh-sville",
+   "see": [
+    "alextown"
+   ],
+   "layers": [
+    {
+     "ch": 6,
+     "cue": "we stopped at a small town called Tarasville",
+     "text": "A small town half a day from HQ where hunters stop on the way west. Where Neil and Oliver hear about the trouble at HQ."
+    }
+   ]
+  },
+  {
+   "id": "cambria",
+   "name": "Cambria",
+   "type": "place",
+   "aliases": [
+    "Cambria"
+   ],
+   "see": [
+    "ronin"
+   ],
+   "layers": [
+    {
+     "ch": 6,
+     "cue": "outside of Cambria",
+     "text": "A town where, five years ago, Neil fought an Archdemon crawling on all fours."
+    }
+   ]
+  },
+  {
+   "id": "wolfblades",
+   "name": "The Wolfblades",
+   "type": "group",
+   "aliases": [
+    "Wolfblades",
+    "Wolfblade",
+    "Wolfblades’"
+   ],
+   "see": [
+    "wolfblade-hq",
+    "head-hunter",
+    "high-council"
+   ],
+   "layers": [
+    {
+     "ch": 1,
+     "cue": "pointing towards the Wolfblade headquarters",
+     "text": "The demon hunters, whose headquarters sits in a snowy forest."
+    },
+    {
+     "ch": 1,
+     "cue": "Wolfblade-issued hunting gear",
+     "text": "Standard gear is a steel breastplate, shoulder and knee guards, a belt with a sheath, and boots. There are branches in Europe, Asia and Africa."
+    },
+    {
+     "ch": 2,
+     "cue": "The lesser hunters wear exactly what",
+     "text": "Lesser hunters wear leather instead of metal. Public places must serve them for free. Orphans raised by them are expected to join, and leaving means leaving the HQ with nothing."
+    },
+    {
+     "ch": 2,
+     "cue": "a symbol of a wolf’s face",
+     "text": "The sigil is a wolf’s face. Their buildings have no windows. Scout centers are one-room buildings and outposts are fortified, with dorms and a shelter."
+    },
+    {
+     "ch": 5,
+     "cue": "serving directly under the Regional Council",
+     "text": "They answer to a Regional Council, under the High Council."
+    }
+   ]
+  },
+  {
+   "id": "high-council",
+   "name": "The High Council",
+   "type": "group",
+   "aliases": [
+    "High Council",
+    "Regional Council",
+    "Regional Councils"
+   ],
+   "see": [
+    "charlemagne",
+    "united-colonies",
+    "alcuin"
+   ],
+   "layers": [
+    {
+     "ch": 5,
+     "cue": "serving directly under the Regional Council",
+     "text": "Each country has a Regional Council, which answers to the High Council in Charlemagne."
+    },
+    {
+     "ch": 5,
+     "cue": "The High Council’s rule is absolute",
+     "text": "Rules the World Capital and holds absolute power over its allied countries, each of which has a Regional Council that answers to it. They created the Wolfblades. A hunter can become a Sentinel and guard the Council in Charlemagne."
+    }
+   ]
+  },
+  {
+   "id": "orphanage",
+   "name": "The orphanage",
+   "type": "group",
+   "aliases": [
+    "orphanage",
+    "the orphanage"
+   ],
+   "see": [
+    "wolfblade-hq"
+   ],
+   "layers": [
+    {
+     "ch": 1,
+     "cue": "school slash orphanage",
+     "text": "A school and orphanage east of the HQ’s main building, with room for about 30 children."
+    },
+    {
+     "ch": 4,
+     "cue": "Orphans are sort of just naturally thrown",
+     "text": "Orphans found by Wolfblades are raised there to be assets. They may leave at adulthood but are cut off from HQ."
+    }
+   ]
+  },
+  {
+   "id": "witches",
+   "name": "Witches",
+   "type": "group",
+   "aliases": [
+    "witch",
+    "witches",
+    "healer witch"
+   ],
+   "see": [
+    "danielle",
+    "travel-orb"
+   ],
+   "layers": [
+    {
+     "ch": 1,
+     "cue": "one of the more powerful witches",
+     "text": "Witches use Arcane Orbs to channel magic. Some work at HQ as healers; healing magic closes wounds but leaves pain behind."
+    },
+    {
+     "ch": 3,
+     "cue": "forged by witches in the capital",
+     "text": "Witches in the capital forge Travel Orbs. The night watch includes witches who can sense demon magic."
+    }
+   ]
+  },
+  {
+   "id": "head-hunter",
+   "name": "Head Hunter",
+   "type": "term",
+   "aliases": [
+    "Head Hunter",
+    "Head Hunters"
+   ],
+   "see": [
+    "neil",
+    "channeling-stone"
+   ],
+   "layers": [
+    {
+     "ch": 1,
+     "cue": "the Head Hunter, the elected leader",
+     "text": "The elected leader of a Wolfblade branch’s hunters."
+    },
+    {
+     "ch": 1,
+     "cue": "Every Head Hunter is required to have a Channeling Stone",
+     "text": "Every Head Hunter must have a weapon with a Channeling Stone."
+    },
+    {
+     "ch": 2,
+     "cue": "I’ve been in your situation",
+     "text": "Neil was made Head Hunter at sixteen, his friendships fell away, and he refuses a deputy."
+    }
+   ]
+  },
+  {
+   "id": "channeling-stone",
+   "name": "Channeling Stone",
+   "type": "term",
+   "aliases": [
+    "Channeling Stone",
+    "Channeling Stones"
+   ],
+   "see": [
+    "magic",
+    "chione"
+   ],
+   "layers": [
+    {
+     "ch": 1,
+     "cue": "The cyan Channeling Stone",
+     "text": "A smooth colored stone set into a weapon that draws a person’s dormant magic out. Every Head Hunter needs one. The kind of magic depends on the stone."
+    },
+    {
+     "ch": 6,
+     "cue": "how he could have used magic without a Channeling Stone",
+     "text": "Neil says nobody can use magic without a Channeling Stone, or an Arcane Orb for witches."
+    }
+   ]
+  },
+  {
+   "id": "magic",
+   "name": "Magic",
+   "type": "term",
+   "aliases": [
+    "magic",
+    "magical"
+   ],
+   "see": [
+    "channeling-stone"
+   ],
+   "layers": [
+    {
+     "ch": 1,
+     "cue": "unfamiliar magic",
+     "text": "The unseen power in the world. Native tribes in America wield forms of it stronger than the explorers’."
+    },
+    {
+     "ch": 1,
+     "cue": "harnesses the dormant magical energy",
+     "text": "Everyone has dormant magic inside. Channeling Stones bring it out as a kind of magic, like Neil’s ice."
+    },
+    {
+     "ch": 3,
+     "cue": "Demons are made up of magic",
+     "text": "Demons are made of magic, and demon magic is detectable."
+    },
+    {
+     "ch": 6,
+     "cue": "Electric magic is the creation",
+     "text": "Concentrated magic that hits something discharges as static and a tingle."
+    }
+   ]
+  },
+  {
+   "id": "chione",
+   "name": "Chione",
+   "type": "term",
+   "aliases": [
+    "Chione"
+   ],
+   "pron": "kye-OH-nee",
+   "say": "Kigh-oh-nee",
+   "see": [
+    "neil",
+    "channeling-stone"
+   ],
+   "layers": [
+    {
+     "ch": 2,
+     "cue": "Chione.”",
+     "text": "The name Oliver and Neil give his sword, after a Greek figure, the daughter of the god of winter."
+    },
+    {
+     "ch": 3,
+     "cue": "turning Chione into a hammer",
+     "text": "Neil uses it to form an ice hammer: a heavy block of ice around the tip, strong enough to shatter hard-skinned demons."
+    }
+   ]
+  },
+  {
+   "id": "travel-orb",
+   "name": "Travel Orb",
+   "type": "term",
+   "aliases": [
+    "Travel Orb",
+    "Travel Orbs"
+   ],
+   "see": [
+    "witches",
+    "hawthorne"
+   ],
+   "layers": [
+    {
+     "ch": 3,
+     "cue": "a rare artifact called a Travel Orb",
+     "text": "A shiny blue orb forged by witches in the capital as an escape for important people. When crushed it teleports the user to a marked place."
+    }
+   ]
+  },
+  {
+   "id": "bounty-board",
+   "name": "Bounty Board",
+   "type": "term",
+   "aliases": [
+    "Bounty Board"
+   ],
+   "see": [
+    "archdemon"
+   ],
+   "layers": [
+    {
+     "ch": 3,
+     "cue": "“Bounty Board” of sorts",
+     "text": "A wooden board at HQ with posters and sketches of active Archdemons, which are the targets of high-ranking hunters."
+    }
+   ]
+  },
+  {
+   "id": "denarii",
+   "name": "Denarii",
+   "type": "term",
+   "aliases": [
+    "Denarii"
+   ],
+   "see": [
+    "wolfblades"
+   ],
+   "layers": [
+    {
+     "ch": 4,
+     "cue": "a large handful of Denarii",
+     "text": "The money in the Colonies. Wolfblades are encouraged to turn down payment, though many take it."
+    }
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "ch": 1,
+   "cue": "I have a good feeling about this one",
+   "when": "Day 1 · Winter",
+   "text": "Neil tracks Blackhound through the forest and kills it at the HQ gate."
+  },
+  {
+   "ch": 1,
+   "cue": "he’s taking your place because you’re taking my place",
+   "when": "Day 1 · Evening",
+   "text": "Alexander announces Oliver as the next Head Hunter."
+  },
+  {
+   "ch": 2,
+   "cue": "After I suited up, I left my dorm",
+   "when": "Day 2 · Morning",
+   "text": "Neil and Oliver set out for Treal."
+  },
+  {
+   "ch": 2,
+   "cue": "I stopped right in front of the rooftop",
+   "when": "Day 2 · Night",
+   "text": "The Shapeshifter takes Oliver, and Pickett confronts it in the cave."
+  },
+  {
+   "ch": 3,
+   "cue": "Without thinking, I ran full speed into the cave",
+   "when": "Day 2 · Night",
+   "text": "Neil and Oliver kill the Shapeshifter and save Pickett."
+  },
+  {
+   "ch": 3,
+   "cue": "It’s nice to see you too, Neil.",
+   "when": "Day 3",
+   "text": "Hawthorne appears at the Treal hospital and escapes."
+  },
+  {
+   "ch": 3,
+   "cue": "Later that day, we received another report",
+   "when": "Day 3",
+   "text": "A scout reports a blizzard in Erikton."
+  },
+  {
+   "ch": 4,
+   "cue": "I see something in the dark.",
+   "when": "Night · Before Erikton",
+   "text": "Neil sees a silhouette in his room."
+  },
+  {
+   "ch": 4,
+   "cue": "As it turns out, Oliver is incredibly good with a bow",
+   "when": "Day 4 · Morning",
+   "text": "Oliver gets a bow and dagger from Winny."
+  },
+  {
+   "ch": 4,
+   "cue": "Right as it fired its ice beam",
+   "when": "Day 4",
+   "text": "The Storm Orb is destroyed and the blizzard lifts."
+  },
+  {
+   "ch": 5,
+   "cue": "After signing my letter",
+   "when": "Days 5–6",
+   "text": "Neil writes to Gunther and heads west with Oliver for a hunt."
+  },
+  {
+   "ch": 5,
+   "cue": "The being that stood before us was none other than Ronin",
+   "when": "Night · Road from Alextown",
+   "text": "Ronin ambushes Neil on the road."
+  },
+  {
+   "ch": 5,
+   "cue": "Hawthorne Carnell stood before a small",
+   "when": "Same night",
+   "text": "Hawthorne reports to Tom Foolery."
+  },
+  {
+   "ch": 6,
+   "cue": "I opened my eyes, meeting a white ceiling",
+   "when": "Next day",
+   "text": "Neil wakes in an Alextown hospital and hears Oliver’s account."
+  },
+  {
+   "ch": 6,
+   "cue": "we stopped at a small town called Tarasville",
+   "when": "Day after",
+   "text": "Pierce tells them the HQ has fallen."
+  }
+ ]
+}

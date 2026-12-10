@@ -1,0 +1,11 @@
+{
+  "name": "Wolfblades",
+  "short_name": "Wolfblades",
+  "description": "Read, listen and explore, with a spoiler-safe companion wiki.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0e1319",
+  "theme_color": "#0e1319",
+  "icons": [{"src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]
+}
