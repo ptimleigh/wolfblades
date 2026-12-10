@@ -18,7 +18,7 @@ import argparse, hashlib, io, json, pathlib, re, subprocess, sys
 import numpy as np, regex, soundfile as sf
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-VOICE, SPEED, NAME_SPEED, VERSION = "af_heart", 0.95, 0.85, 1      # bump VERSION to force a full re-render
+VOICE, SPEED, NAME_SPEED, VERSION = "am_onyx", 0.95, 0.85, 1      # bump VERSION to force a full re-render
 
 # Must match splitSentences() in js/data.js exactly (verified by tools/check_sentences.js).
 SPLIT = regex.compile(r"(?<=[.!?…][\"”’')\]_]*)\s+(?=[\"“‘'(_]*[A-Z“])")
@@ -58,6 +58,18 @@ def encode_mp3(audio, sr):
     return subprocess.run(["ffmpeg", "-loglevel", "error", "-i", "pipe:0", "-ac", "1", "-b:a", "48k", "-f", "mp3", "pipe:1"],
                           input=wav.getvalue(), capture_output=True, check=True).stdout
 
+def block_voices(c, rules):
+    """content/voices.json: {"2": [{"cue": "text inside the first paragraph", "voice": "am_eric"}]}.
+    From the cue's paragraph, that voice reads on until the next scene break (or the chapter's end)."""
+    out, bl = {}, c["blocks"]
+    for r in rules.get(str(c["n"]), []):
+        start = next((i for i, b in enumerate(bl) if b["t"] == "p" and norm(r["cue"]) in norm(EM.sub(r"\1", b["x"]))), None)
+        if start is None: sys.exit(f"voices.json: cue not found in chapter {c['n']}: {r['cue']!r}")
+        for i in range(start, len(bl)):
+            if bl[i]["t"] == "br": break
+            out[i] = r["voice"]
+    return out
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", required=True); ap.add_argument("--voices", required=True)
@@ -68,6 +80,7 @@ def main():
     book = json.loads((ROOT / "data/book.json").read_text(encoding="utf-8"))
     wiki = json.loads((ROOT / "data/wiki.json").read_text(encoding="utf-8"))
     prep = make_prep(wiki)
+    vp = ROOT / "content/voices.json"; vrules = json.loads(vp.read_text(encoding="utf-8")) if vp.exists() else {}
     mpath = ROOT / "data/audio.json"
     man = json.loads(mpath.read_text()) if mpath.exists() and mpath.read_text().strip() not in ("", "{}") else {}
     if man.get("voice") != VOICE: man = {"voice": VOICE, "clips": {}, "names": {}}
@@ -103,9 +116,11 @@ def main():
         jobs = [("0", f"Chapter {c['n']}. {c['blocks'][0]['x']}." if c["blocks"][0]["t"] == "h" else f"Chapter {c['n']}.", c["blocks"][0].get("h", ""))]
         jobs += [(str(i), b["x"], b["h"]) for i, b in enumerate(c["blocks"]) if b["t"] == "p"]
 
+        bv = block_voices(c, vrules)
         for key, text, th in jobs:
+            voice = bv.get(int(key), VOICE)
             sents = [prep(s) for s in sentences(text)]
-            rh = sha("|".join(sents) + f"|{VOICE}|{SPEED}|{VERSION}")
+            rh = sha("|".join(sents) + f"|{voice}|{SPEED}|{VERSION}")
             fpath = outdir / f"p{int(key):04d}.mp3"
             if rh in pool:
                 old, data = pool[rh]
@@ -116,7 +131,7 @@ def main():
             parts, starts, t = [], [], 0.0
             sr = 24000
             for s in sents:
-                audio, sr = k.create(s, voice=VOICE, speed=SPEED, lang="en-us")
+                audio, sr = k.create(s, voice=voice, speed=SPEED, lang="en-us")
                 starts.append(round(t, 2)); parts += [audio, np.zeros(int(sr * 0.12), dtype=np.float32)]
                 t += len(audio) / sr + 0.12
             parts.append(np.zeros(int(sr * 0.35), dtype=np.float32)); t += 0.35   # breath between paragraphs
