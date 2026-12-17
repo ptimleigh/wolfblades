@@ -127,7 +127,7 @@ export function narrationText(raw) {
       return sp === target ? null : [new RegExp("(?<![\\w'])" + reEsc(norm(target)) + "(?!\\w)", "g"), sp];
     }).filter(Boolean);
   }
-  let t = norm(stripEm(raw)).replace(/\*{2,}ing/g, "bleeping").replace(/\*{2,}/g, "bleep").replace(/\s*\n\s*/g, " ");
+  let t = norm(stripEm(raw)).replace(/\*{2,}ing/g, "bleeping").replace(/\*{2,}/g, "bleep").replace(/[★☆]{2,}/g, (m) => `${[...m].filter((c) => c === "★").length} out of ${m.length} stars`).replace(/\s*\n\s*/g, " ");
   if (get().pron) for (const [rx, say] of pronRules) t = t.replace(rx, say);
   return t;
 }

@@ -48,6 +48,7 @@ def make_prep(wiki):
     def prep(t):
         t = EM.sub(r"\1", norm(t))   # italics are for the page; the voice just reads the words
         t = re.sub(r"\*{2,}ing", "bleeping", t); t = re.sub(r"\*{2,}", "bleep", t)
+        t = re.sub(r"[★☆]{2,}", lambda m: f"{m.group().count('★')} out of {len(m.group())} stars", t)   # danger ratings
         t = re.sub(r"\s*\n\s*", " ", t)
         for rx, sp in rules: t = rx.sub(sp, t)
         return t
