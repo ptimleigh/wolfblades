@@ -14,7 +14,7 @@ export const on = (ev, f) => (listeners[ev].add(f), () => listeners[ev].delete(f
 const emit = (ev, ...a) => listeners[ev].forEach((f) => f(...a));
 
 let ch = 0, items = [], pos = 0, sIdx = 0, state = "stopped", token = 0, sleepTimer = 0, sleepEnd = false, wake = null;
-let el = null, clipPos = -1;   // shared <audio> element, and which item it currently holds
+let el = null, spare = null, clipPos = -1;   // two shared <audio> elements (playing / preloading the next clip), and which item `el` holds
 
 const clipFor = (n, key, th) => {
   if (!get().recorded) return null;
@@ -26,13 +26,24 @@ export const hasRecorded = (n) => !!chapter(n)?.blocks.some((b, i) => b.t === "p
 
 export const status = () => ({ ch, pos, s: sIdx, count: items.length, state, mode: items[pos]?.clip ? "clip" : "tts", block: items[pos]?.i ?? -1 });
 
-function setState(s) { state = s; emit("state", status()); updateWake(); }
+function setState(s) {
+  state = s; emit("state", status()); updateWake();
+  if ("mediaSession" in navigator) navigator.mediaSession.playbackState = s === "playing" ? "playing" : s === "paused" ? "paused" : "none";
+}
 async function updateWake() {
   try {
-    if (state === "playing" && "wakeLock" in navigator && !wake) wake = await navigator.wakeLock.request("screen");
-    else if (state !== "playing" && wake) { await wake.release(); wake = null; }
+    if (state === "playing" && "wakeLock" in navigator && !wake) {
+      wake = await navigator.wakeLock.request("screen");
+      wake.addEventListener("release", () => { wake = null; });   // the browser drops it whenever the page is hidden
+    } else if (state !== "playing" && wake) { await wake.release(); wake = null; }
   } catch { wake = null; }
 }
+// Coming back to the app: take the screen lock again, and if the browser paused the clip behind our back, carry on.
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState !== "visible" || state !== "playing") return;
+  updateWake();
+  if (el && clipPos === pos && el.paused && !el.ended) el.play().catch(() => {});
+});
 
 export function voices() {
   return synth ? synth.getVoices().filter((v) => /^en/i.test(v.lang)).sort((a, b) => a.name.localeCompare(b.name)) : [];
@@ -72,13 +83,20 @@ function getEl() {
   // One shared element, created during the user's first tap: mobile browsers only allow
   // back-to-back playback if the same element that was unlocked by a gesture keeps being reused.
   if (!el) {
-    el = new Audio(); el.preload = "auto";
-    el.addEventListener("timeupdate", onTime);
-    el.addEventListener("ended", () => { if (state === "playing") itemDone(); });
-    el.addEventListener("error", () => {      // missing/blocked clip: fall back to the built-in voice for this paragraph
-      const it = items[pos]; if (!it?.clip || state !== "playing") return;
-      it.clip = null; clipPos = -1; startItem(sIdx);
-    });
+    // Two elements, both created in the user's tap: while one plays, the other has already loaded the next clip, so the
+    // hand-over is instant. That matters with the screen off, where a gap (or a fresh load) lets the phone suspend the audio.
+    const make = () => {
+      const a = new Audio(); a.preload = "auto"; a._for = -1;
+      a.addEventListener("timeupdate", () => { if (a === el) onTime(); });
+      a.addEventListener("ended", () => { if (a === el && state === "playing") itemDone(); });
+      a.addEventListener("error", () => {      // missing/blocked clip: fall back to the built-in voice for this paragraph
+        if (a !== el) { a._for = -1; return; }
+        const it = items[pos]; if (!it?.clip || state !== "playing") return;
+        it.clip = null; clipPos = -1; startItem(sIdx);
+      });
+      return a;
+    };
+    el = make(); spare = make();
   }
   return el;
 }
@@ -94,7 +112,7 @@ function onTime() {
 function stopEngines() {
   token++;
   synth?.cancel();
-  if (el) { el.pause(); el.removeAttribute("src"); el.load(); }
+  for (const a of [el, spare]) if (a) { a.pause(); a.removeAttribute("src"); a.load(); a._for = -1; }
   clipPos = -1;
 }
 
@@ -107,13 +125,31 @@ function startItem(startS = 0) {
 
 function playClip(it, startS) {
   token++; synth?.cancel();
-  const e = getEl(), offset = it.clip.s[startS] || 0;
-  e.src = it.clip.f; clipPos = pos;
+  getEl();
+  const offset = it.clip.s[startS] || 0;
+  if (spare._for === pos && offset === 0 && spare.src) {      // the next clip is already loaded in the spare element: swap and go
+    const old = el; el = spare; spare = old; old.pause();
+  }
+  const e = el;
+  if (e._for !== pos) { e.src = it.clip.f; e._for = pos; }
+  clipPos = pos;
   e.defaultPlaybackRate = e.playbackRate = get().rate;
   if (offset > 0) e.addEventListener("loadedmetadata", () => { e.currentTime = offset; }, { once: true });
-  e.play().catch(() => setState("paused"));
+  else if (e.currentTime > 0.05) e.currentTime = 0;
+  const go = () => e.play().catch(() => {
+    // Backgrounded pages can refuse a play(); try once more shortly before giving up and showing "paused".
+    setTimeout(() => { if (state === "playing" && e === el && e.paused) e.play().catch(() => setState("paused")); }, 400);
+  });
+  go();
   emit("sentence", ch, it.i, startS);
-  const nxt = items[pos + 1]?.clip; if (nxt) fetch(nxt.f).catch(() => {});   // warm the cache so the next clip starts instantly
+  preloadNext();
+}
+
+function preloadNext() {
+  const nxt = items[pos + 1];
+  if (!nxt?.clip || !spare) return;
+  if (spare._for !== pos + 1) { spare.src = nxt.clip.f; spare._for = pos + 1; spare.load(); }
+  spare.defaultPlaybackRate = spare.playbackRate = get().rate;
 }
 
 function speakTTS(it, startS) {
@@ -187,7 +223,7 @@ export function jumpToBlock(block, s = 0) {
 export function stop() { stopEngines(); items = []; ch = 0; pos = 0; setState("stopped"); }
 export function setRate(r) {
   set({ rate: r });
-  if (el) el.defaultPlaybackRate = el.playbackRate = r;
+  for (const a of [el, spare]) if (a) a.defaultPlaybackRate = a.playbackRate = r;
   if (state === "playing" && !items[pos]?.clip) startItem(sIdx);
 }
 export function setSleep(v) {
