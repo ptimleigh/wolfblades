@@ -20,7 +20,7 @@
    "summary": "A flashback shows Neil fighting a metal demon outside Cambria five years ago. Neil survives because Oliver blasted Ronin with an arrow of unknown explosive magic. In Tarasville, Pierce tells them that hundreds of demons wiped out the HQ and that Tom Foolery led them."
   },
   "7": {
-   "summary": "Neil blames himself for not warning anyone Tom Foolery might have survived. Riding toward the ruined HQ with Oliver and Pierce, they meet Hawthorne, who admits to sending Ronin and says the demons will take the Colonies. At HQ they find the destruction, far fewer bodies than expected, and no survivors. When Hawthorne turns up beside Marley’s body, Neil attacks him."
+   "summary": "Neil blames himself for not warning anyone Tom Foolery might have survived. Hawthorne meets them on the road and urges them to hide in Tarasville while demons take the Colonies. At the ruined HQ, with far fewer bodies than expected, Neil beats Hawthorne almost senseless. A mouth-faced Archdemon carries Hawthorne off, announcing the Wolfblades are prisoners. Pierce talks Neil around, and they set out for Alcuin."
   }
  },
  "entries": [
@@ -96,6 +96,16 @@
      "ch": 7,
      "cue": "Ten years ago, Pedro took Hawthorne and I",
      "text": "Ten years ago he told everyone Tom Foolery was certainly dead, and he blames that certainty for the fall of the Wolfblades. He never wanted to lead, and he is trying to control the rage that once drove his friends away."
+    },
+    {
+     "ch": 7,
+     "cue": "Hawthorne pointed his sword in my direction",
+     "text": "Dodges a plasma beam, surrenders his sword to protect Oliver and Pierce, then tackles Hawthorne and beats him nearly unrecognizable until Pierce and Oliver pull him off. Afterwards he blames himself for the HQ’s fall."
+    },
+    {
+     "ch": 7,
+     "cue": "Alright,” I said, finding myself smiling",
+     "text": "Pierce tells him to stop blaming himself or everyone else and to accept help. Neil agrees to go to Alcuin."
     }
    ]
   },
@@ -153,6 +163,11 @@
      "ch": 7,
      "cue": "Oliver was sitting behind me on Gloria",
      "text": "Rides with Neil and Pierce, chatty and cheerful to Neil’s irritation. He is sick at the sight of the bodies. At HQ his poster of a famous hero is found torn up, and he blushes at being teased for his crush."
+    },
+    {
+     "ch": 7,
+     "cue": "Like Chase Caliber!” Oliver blurted",
+     "text": "Helps pull Neil off Hawthorne, in tears, and hopes Chase Caliber will come to help."
     }
    ]
   },
@@ -190,6 +205,11 @@
      "ch": 7,
      "cue": "Pierce had wanted to get something to eat",
      "text": "Wounded and hungry, he returns to HQ with Neil. He shows he has a backpack of cookbooks, medical books, arcanology books and a homemade rifle built from scavenged parts."
+    },
+    {
+     "ch": 7,
+     "cue": "Hmm…” Pierce dropped his backpack",
+     "text": "Identifies the demon from Neil’s Demonology book. Then he tells Neil he pushes people away, bottles up rage and swings between self-pity and blame, and that the Wolfblades can still be saved. Insists they go to Alcuin."
     }
    ]
   },
@@ -223,6 +243,11 @@
      "ch": 5,
      "cue": "Alexander has retired",
      "text": "Retired; the letter says leadership passed to Neil."
+    },
+    {
+     "ch": 7,
+     "cue": "Alexander, who apparently was nowhere to be found",
+     "text": "Was away from HQ during the attack and his whereabouts are unknown. Pierce says he failed to protect them or teach Neil how to lead."
     }
    ]
   },
@@ -309,6 +334,11 @@
      "ch": 7,
      "cue": "Hawthorne drew his sword",
      "text": "Fights with a longsword whose Channeling Stone produces a lethal mix of electric and fire magic. Neil attacks him at HQ after finding the Wolfblades gone."
+    },
+    {
+     "ch": 7,
+     "cue": "He was unmoving on the dirt",
+     "text": "Left unconscious and unrecognizable, and then carried off over the shoulder of a demon."
     }
    ]
   },
@@ -821,6 +851,16 @@
      "ch": 5,
      "cue": "Jawman! Who is it?",
      "text": "An Archdemon who stands guard at Foolery’s cottage and wears a purple suit. Large and scaly with no eyes, ears or nose and a huge toothy mouth. Hawthorne mocks him. Foolery calls him chatterface."
+    },
+    {
+     "ch": 7,
+     "cue": "a demon in a purple suit",
+     "text": "A seven-foot, green-skinned Archdemon in a purple suit with a mouth for a face appears at HQ, spits acid, and carries Hawthorne away."
+    },
+    {
+     "ch": 7,
+     "cue": "I think what we just saw was the Maw of the Marsh",
+     "text": "Pierce’s book calls this demon the Maw of the Marsh. The text doesn’t say whether it is the same demon as Jawman."
     }
    ]
   },
@@ -928,6 +968,11 @@
      "ch": 7,
      "cue": "After about an hour, I could finally see the HQ up ahead",
      "text": "Wrecked: the gate and doors blown out, walls charred, the mess hall caved in, the watchtower toppled into the east wall. Only about a dozen bodies, far fewer than the hundreds who lived there, so the rest of the hunters are missing. Dorms were searched but are mostly intact."
+    },
+    {
+     "ch": 7,
+     "cue": "the Wolfblades that resided within this headquarters",
+     "text": "The demon says the hunters were taken prisoner."
     }
    ]
   },
@@ -1023,6 +1068,11 @@
      "ch": 5,
      "cue": "Alcuin, the capital city",
      "text": "Capital of the United Colonies. Neil thinks its Wolfblades are lazy and money-hungry because they serve the Regional Council directly."
+    },
+    {
+     "ch": 7,
+     "cue": "Let’s pay a visit to Alcuin",
+     "text": "Neil, Oliver and Pierce decide to go there to ask the Regional Council for help."
     }
    ]
   },
@@ -1190,6 +1240,11 @@
      "ch": 7,
      "cue": "Where are the rest of the bodies",
      "text": "Most of the hunters at HQ are unaccounted for after the attack."
+    },
+    {
+     "ch": 7,
+     "cue": "We have taken the Wolfblades that resided",
+     "text": "A demon announces they were taken captive and “will never see the light of day ever again.” Pierce points out it means they are alive."
     }
    ]
   },
@@ -1392,6 +1447,11 @@
      "ch": 3,
      "cue": "turning Chione into a hammer",
      "text": "Neil uses it to form an ice hammer: a heavy block of ice around the tip, strong enough to shatter hard-skinned demons."
+    },
+    {
+     "ch": 7,
+     "cue": "I reached my hand, the one holding Chione",
+     "text": "Neil drops it as a surrender and later picks it up from the dirt."
     }
    ]
   },
@@ -1412,6 +1472,11 @@
      "ch": 3,
      "cue": "a rare artifact called a Travel Orb",
      "text": "A shiny blue orb forged by witches in the capital as an escape for important people. When crushed it teleports the user to a marked place."
+    },
+    {
+     "ch": 7,
+     "cue": "pulling a Travel Orb from his pocket",
+     "text": "Hawthorne goes to use one to leave, but Neil tackles him first and the orb rolls away."
     }
    ]
   },
@@ -1495,6 +1560,11 @@
      "ch": 7,
      "cue": "Chase Caliber. That totally isn’t his real name",
      "text": "Called the most powerful Wolfblade and the most powerful human alive, with the rank of Sentinel Ultimum, whose job is to guard the High Council in Charlemagne. Beloved, charming and handsome. Neil finds him fake. Oliver has a poster of him and adores him."
+    },
+    {
+     "ch": 7,
+     "cue": "Like Chase Caliber.” Pierce echoed",
+     "text": "Oliver and Pierce hope the Sentinels in Charlemagne might send help."
     }
    ]
   },
@@ -1553,6 +1623,27 @@
      "ch": 7,
      "cue": "a rare type of magic typically referred to as “plasma.”",
      "text": "A rare kind of magic, a mix of electric and fire. Very lethal."
+    }
+   ]
+  },
+  {
+   "id": "maw",
+   "name": "Maw of the Marsh",
+   "type": "demon",
+   "aliases": [
+    "Maw of the Marsh",
+    "the Maw"
+   ],
+   "pron": "MAW of the MARSH",
+   "see": [
+    "jawman",
+    "archdemon"
+   ],
+   "layers": [
+    {
+     "ch": 7,
+     "cue": "I think what we just saw was the Maw of the Marsh",
+     "text": "A seven-foot Archdemon in Pierce’s Demonology book, with green skin, three fingers and a face made only of a mouth. It hides in water, leaps out at prey and spits acid. The demon at HQ looks like this."
     }
    ]
   }
@@ -1665,6 +1756,18 @@
    "cue": "Hawthorne drew his sword",
    "when": "Same day",
    "text": "Neil and Hawthorne fight."
+  },
+  {
+   "ch": 7,
+   "cue": "Something huge hit the ground in front of Hawthorne",
+   "when": "Same day",
+   "text": "An Archdemon takes Hawthorne and says the Wolfblades are captives."
+  },
+  {
+   "ch": 7,
+   "cue": "Let’s pay a visit to Alcuin",
+   "when": "Same day",
+   "text": "Neil, Oliver and Pierce set out for Alcuin."
   }
  ]
 }
