@@ -21,6 +21,9 @@
   },
   "7": {
    "summary": "Neil blames himself for not warning anyone Tom Foolery might have survived. Hawthorne meets them on the road and urges them to hide in Tarasville while demons take the Colonies. At the ruined HQ, with far fewer bodies than expected, Neil beats Hawthorne almost senseless. A mouth-faced Archdemon carries Hawthorne off, announcing the Wolfblades are prisoners. Pierce talks Neil around, and they set out for Alcuin."
+  },
+  "8": {
+   "summary": "Tom Foolery’s army has made Erikton its base. Jawman brings the beaten Hawthorne to Foolery, who heals him and learns about Oliver’s magic from a wrecked Ronin. Foolery wants Oliver alive as the “key” to his old plan and orders the army to Maleperduis. Ronin asks, in return, for help finding her daughter."
   }
  },
  "entries": [
@@ -168,6 +171,11 @@
      "ch": 7,
      "cue": "Like Chase Caliber!” Oliver blurted",
      "text": "Helps pull Neil off Hawthorne, in tears, and hopes Chase Caliber will come to help."
+    },
+    {
+     "ch": 8,
+     "cue": "I just have a hunch about him",
+     "text": "Foolery has a hunch about him and needs him alive."
     }
    ]
   },
@@ -210,6 +218,11 @@
      "ch": 7,
      "cue": "Hmm…” Pierce dropped his backpack",
      "text": "Identifies the demon from Neil’s Demonology book. Then he tells Neil he pushes people away, bottles up rage and swings between self-pity and blame, and that the Wolfblades can still be saved. Insists they go to Alcuin."
+    },
+    {
+     "ch": 8,
+     "cue": "I think he works in maintenance",
+     "text": "Hawthorne barely knows who he is."
     }
    ]
   },
@@ -284,7 +297,8 @@
    "type": "character",
    "aliases": [
     "Hawthorne Carnell",
-    "Hawthorne"
+    "Hawthorne",
+    "Thorny"
    ],
    "pron": "HAW-thorn kar-NELL",
    "say": "Haw-thorn Car-nell",
@@ -339,6 +353,11 @@
      "ch": 7,
      "cue": "He was unmoving on the dirt",
      "text": "Left unconscious and unrecognizable, and then carried off over the shoulder of a demon."
+    },
+    {
+     "ch": 8,
+     "cue": "Hawthorne groggily opened his eyes",
+     "text": "Healed by Tom Foolery, who calls him Thorny and had warned him not to go see Neil. Hawthorne says he hoped to calm Neil and give him peace."
     }
    ]
   },
@@ -642,6 +661,11 @@
      "ch": 3,
      "cue": "it started to change shape",
      "text": "Its stomach is the weak point and the shell is nearly unbreakable. It died when Neil cut through its core mid-transformation, and it crumbled to dust. It said it served no one and spoke of an agenda."
+    },
+    {
+     "ch": 8,
+     "cue": "to allow Shapeshifters to infiltrate the town",
+     "text": "Several were used to infiltrate Erikton."
     }
    ]
   },
@@ -686,6 +710,11 @@
      "ch": 4,
      "cue": "I created a small ice pillar",
      "text": "The one in Erikton made a blizzard and fired ice beams. Neil launched it into the sky with an ice pillar and Oliver shot it down."
+    },
+    {
+     "ch": 8,
+     "cue": "The Storm Orb’s attack on Erikton had been a diversion",
+     "text": "The attack was a diversion so Shapeshifters could infiltrate Erikton and take it over from inside."
     }
    ]
   },
@@ -832,6 +861,16 @@
      "ch": 7,
      "cue": "Ten years ago, Pedro took Hawthorne and I",
      "text": "Pedro and Alexander had fought him for decades. On the mission ten years ago, Neil saw a bubble of swirling purple lights, and Pedro made it explode. Neil told everyone Foolery was dead, and now believes that was his mistake."
+    },
+    {
+     "ch": 8,
+     "cue": "an Archdemon wearing a full suit, complete with a top hat",
+     "text": "Runs the demon army from Erikton. Wears a full suit and top hat, jokes constantly, and does impressions. He says he can heal, and he heals Hawthorne. He admits he underestimated Neil."
+    },
+    {
+     "ch": 8,
+     "cue": "I need a key",
+     "text": "Wants Oliver alive. He says that to recreate his original plan from ten years ago he needs “a key,” and that the boy may be it."
     }
    ]
   },
@@ -840,7 +879,8 @@
    "name": "Jawman",
    "type": "demon",
    "aliases": [
-    "Jawman"
+    "Jawman",
+    "Chatterface"
    ],
    "pron": "JAW-man",
    "see": [
@@ -861,6 +901,11 @@
      "ch": 7,
      "cue": "I think what we just saw was the Maw of the Marsh",
      "text": "Pierce’s book calls this demon the Maw of the Marsh. The text doesn’t say whether it is the same demon as Jawman."
+    },
+    {
+     "ch": 8,
+     "cue": "Jawman had a strong distaste",
+     "text": "Despises the many unintelligent demons who live only to be commanded, and most things generally, though he rarely complains. He thinks Foolery is too lenient with Hawthorne."
     }
    ]
   },
@@ -901,6 +946,16 @@
      "ch": 6,
      "cue": "I defeated her, with magic",
      "text": "In flashback she is the demon from the Cambria forest that chased a girl, which Neil believed he had killed. She reappeared months later as Ronin."
+    },
+    {
+     "ch": 8,
+     "cue": "Her entire lower half was gone",
+     "text": "Survives, but her lower half is gone and she crawls on two uneven arms. She says Oliver’s exploding arrows did it, and demands a second chance."
+    },
+    {
+     "ch": 8,
+     "cue": "I want to find my daughter",
+     "text": "Wants to find her daughter, who ran away when she became a demon, so she can turn her into a demon too."
     }
    ]
   },
@@ -1028,6 +1083,11 @@
      "ch": 4,
      "cue": "Erikton is a much larger town than Treal",
      "text": "Larger than Treal and in an open field closer to HQ. Hunters are stationed there at an outpost. Raided often by demons. A strange blizzard has trapped it."
+    },
+    {
+     "ch": 8,
+     "cue": "relocated to the town of Erikton",
+     "text": "Conquered by Foolery’s army and used as a base. Most townspeople are in the jail or shelter."
     }
    ]
   },
@@ -1245,6 +1305,11 @@
      "ch": 7,
      "cue": "We have taken the Wolfblades that resided",
      "text": "A demon announces they were taken captive and “will never see the light of day ever again.” Pierce points out it means they are alive."
+    },
+    {
+     "ch": 8,
+     "cue": "Most of the townsfolk were captured and imprisoned",
+     "text": "Foolery’s army is imprisoning the people of Erikton."
     }
    ]
   },
@@ -1277,6 +1342,11 @@
      "ch": 7,
      "cue": "even the High Council would’ve sent",
      "text": "Neil says the High Council might have sent Sentinels to hunt Foolery."
+    },
+    {
+     "ch": 8,
+     "cue": "like a pair of Capital Sentinels",
+     "text": "Kobold guards imitate the Sentinels who guard the capital."
     }
    ]
   },
@@ -1646,6 +1716,96 @@
      "text": "A seven-foot Archdemon in Pierce’s Demonology book, with green skin, three fingers and a face made only of a mouth. It hides in water, leaps out at prey and spits acid. The demon at HQ looks like this."
     }
    ]
+  },
+  {
+   "id": "kobold",
+   "name": "Kobold",
+   "type": "demon",
+   "aliases": [
+    "Kobold",
+    "Kobolds"
+   ],
+   "pron": "KOH-bold",
+   "see": [
+    "archdemon",
+    "tom-foolery"
+   ],
+   "layers": [
+    {
+     "ch": 2,
+     "cue": "small ones like Reptilians and Kobolds",
+     "text": "A small kind of demon that attacks towns."
+    },
+    {
+     "ch": 8,
+     "cue": "Also known as a Hobgoblin or a Trasgu",
+     "text": "Also called a Hobgoblin or Trasgu: short, goblin-like demons that seem to come from western Europe. They have a child’s intelligence, so they follow smarter demons, and are agile and tenacious. One is easy for a hunter; a group can be deadly. Danger level two out of six."
+    }
+   ]
+  },
+  {
+   "id": "deathwalker",
+   "name": "Deathwalker",
+   "type": "demon",
+   "aliases": [
+    "Deathwalker"
+   ],
+   "pron": "DETH-waw-ker",
+   "see": [
+    "tom-foolery",
+    "ronin"
+   ],
+   "layers": [
+    {
+     "ch": 8,
+     "cue": "according to Deathwalker",
+     "text": "A demon among Foolery’s forces who reported Ronin’s state to him."
+    }
+   ]
+  },
+  {
+   "id": "maleperduis",
+   "name": "Maleperduis",
+   "type": "place",
+   "aliases": [
+    "Maleperduis"
+   ],
+   "pron": "mal-per-DWEE",
+   "see": [
+    "tom-foolery"
+   ],
+   "layers": [
+    {
+     "ch": 8,
+     "cue": "We’ll be heading to Maleperduis immediately",
+     "text": "Where Foolery orders his army to go next."
+    }
+   ]
+  },
+  {
+   "id": "compendium",
+   "name": "Demonology Compendium",
+   "type": "term",
+   "aliases": [
+    "Demonology Compendium",
+    "Demonology encyclopedia"
+   ],
+   "see": [
+    "archdemon",
+    "kobold"
+   ],
+   "layers": [
+    {
+     "ch": 4,
+     "cue": "taking all my knowledge directly from my Demonology encyclopedia",
+     "text": "The hunters’ reference book on demons. Neil quotes it from memory."
+    },
+    {
+     "ch": 8,
+     "cue": "Demonology Compendium Entry #5",
+     "text": "Entries describe each demon’s origin, behavior and a danger level out of six stars."
+    }
+   ]
   }
  ],
  "timeline": [
@@ -1768,6 +1928,18 @@
    "cue": "Let’s pay a visit to Alcuin",
    "when": "Same day",
    "text": "Neil, Oliver and Pierce set out for Alcuin."
+  },
+  {
+   "ch": 8,
+   "cue": "Jawman, accompanied by a wounded Hawthorne",
+   "when": "Same day",
+   "text": "Jawman brings Hawthorne to Tom Foolery in Erikton."
+  },
+  {
+   "ch": 8,
+   "cue": "We’re moving out!",
+   "when": "Same day",
+   "text": "Foolery orders the army to Maleperduis and promises Ronin help finding her daughter."
   }
  ]
 }
