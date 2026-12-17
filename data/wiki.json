@@ -17,6 +17,9 @@
   },
   "6": {
    "summary": "A flashback shows Neil fighting a metal demon outside Cambria five years ago. Neil survives because Oliver blasted Ronin with an arrow of unknown explosive magic. In Tarasville, Pierce tells them that hundreds of demons wiped out the HQ and that Tom Foolery led them."
+  },
+  "7": {
+   "summary": "Neil blames himself for not warning anyone Tom Foolery might have survived. Riding toward the ruined HQ with Oliver and Pierce, they meet Hawthorne, who admits to sending Ronin and says the demons will take the Colonies. At HQ they find the destruction, far fewer bodies than expected, and no survivors. When Hawthorne turns up beside Marley’s body, Neil attacks him."
   }
  },
  "entries": [
@@ -97,6 +100,12 @@
      "cue": "Five years ago, there was a report",
      "text": "Years earlier he fought a metal Archdemon outside Cambria, chose not to check that it had died, and has blamed himself for the consequences since.",
      "p": 1
+    },
+    {
+     "ch": 7,
+     "cue": "Ten years ago, Pedro took Hawthorne and I",
+     "text": "Ten years ago he told everyone Tom Foolery was certainly dead, and he blames that certainty for the fall of the Wolfblades. He never wanted to lead, and he is trying to control the rage that once drove his friends away.",
+     "p": 1
     }
    ]
   },
@@ -156,6 +165,12 @@
      "cue": "I defeated her, with magic",
      "text": "He says he drove Ronin off with an exploding arrow, even though he has no Channeling Stone and shouldn’t be able to use magic. Neil can’t name the kind of magic.",
      "p": 26
+    },
+    {
+     "ch": 7,
+     "cue": "Oliver was sitting behind me on Gloria",
+     "text": "Rides with Neil and Pierce, chatty and cheerful to Neil’s irritation. He is sick at the sight of the bodies. At HQ his poster of a famous hero is found torn up, and he blushes at being teased for his crush.",
+     "p": 9
     }
    ]
   },
@@ -191,6 +206,12 @@
      "cue": "the man who stood in the doorway",
      "text": "Escapes from HQ wounded and tells Neil the HQ was attacked that morning.",
      "p": 70
+    },
+    {
+     "ch": 7,
+     "cue": "Pierce had wanted to get something to eat",
+     "text": "Wounded and hungry, he returns to HQ with Neil. He shows he has a backpack of cookbooks, medical books, arcanology books and a homemade rifle built from scavenged parts.",
+     "p": 8
     }
    ]
   },
@@ -250,6 +271,12 @@
      "cue": "Danielle Muzimu",
      "text": "A witch in her late 40s, older than most Wolfblades. Stout, kind and quiet, with a knowing smile. Dresses casually in a cardigan. Her magic can’t heal, but she tells Neil to see a witch who can, and to go easier on Pierce.",
      "p": 68
+    },
+    {
+     "ch": 7,
+     "cue": "Pierce was also looking for Danielle",
+     "text": "Not among the bodies. Neil thinks she probably escaped.",
+     "p": 42
     }
    ]
   },
@@ -305,6 +332,18 @@
      "cue": "Hawthorne Carnell stood before a small",
      "text": "In Vendetta we see him report to Tom Foolery, which Neil doesn’t witness. He has arranged Ronin’s ambush and told her not to hurt the redheaded boy. He is wary of Foolery’s plans.",
      "p": 77
+    },
+    {
+     "ch": 7,
+     "cue": "Speak of the devil",
+     "text": "Waits on the road to HQ and admits he sent Ronin and faked the Alextown report, saying he was following orders. He wants the three of them to hide in Tarasville and tells Neil that demons will overrun the Colonies, which he thinks will bring peace between humans and demons.",
+     "p": 20
+    },
+    {
+     "ch": 7,
+     "cue": "Hawthorne drew his sword",
+     "text": "Fights with a longsword whose Channeling Stone produces a lethal mix of electric and fire magic. Neil attacks him at HQ after finding the Wolfblades gone.",
+     "p": 76
     }
    ]
   },
@@ -326,6 +365,12 @@
      "cue": "The Wolfblade blacksmiths are a bit",
      "text": "Head of the HQ’s blacksmiths. Short, soot-covered, dark red hair, gruff but friendly. She is a little older than Neil, who once had a crush on her. Calls him “Corny.”",
      "p": 15
+    },
+    {
+     "ch": 7,
+     "cue": "We were specifically trying to see if Winny",
+     "text": "Not found among the dead.",
+     "p": 42
     }
    ]
   },
@@ -445,6 +490,12 @@
      "cue": "best swordsman in the Colonies",
      "text": "Said to be the best swordsman in the Colonies. In his 50s, he picked two orphans as apprentices: Neil and Hawthorne. He was killed on the same mission where Hawthorne was corrupted.",
      "p": 65
+    },
+    {
+     "ch": 7,
+     "cue": "Ten years ago, Pedro took Hawthorne and I",
+     "text": "Died when he made a giant bubble of purple lights explode, believed at the time to have killed Tom Foolery too.",
+     "p": 1
     }
    ]
   },
@@ -487,6 +538,12 @@
      "cue": "I call her Gloria after my grandmother",
      "text": "A dark gray mare with white speckles. Neil’s favorite of the HQ’s few horses; he named her after his grandmother, Gloria Estrella.",
      "p": 24
+    },
+    {
+     "ch": 7,
+     "cue": "I boarded Gloria at the ruins",
+     "text": "Upset by a dead horse in the ruined stable.",
+     "p": 40
     }
    ]
   },
@@ -536,6 +593,12 @@
      "cue": "I have a hunch",
      "text": "About fourteen feet tall, with black fur and red eyes. It is smarter than expected, and Neil suspects that it was acting for something bigger. Neil kills it at the end of the chapter.",
      "p": 32
+    },
+    {
+     "ch": 7,
+     "cue": "there’s no doubt in my mind that Blackhound",
+     "text": "Neil now believes Tom Foolery and Hawthorne sent it.",
+     "p": 18
     }
    ]
   },
@@ -807,6 +870,12 @@
      "cue": "It was Tom Foolery.",
      "text": "Pierce says Foolery led the attack on the HQ. Neil saw him explode ten years ago and doesn’t see how he survived.",
      "p": 83
+    },
+    {
+     "ch": 7,
+     "cue": "Ten years ago, Pedro took Hawthorne and I",
+     "text": "Pedro and Alexander had fought him for decades. On the mission ten years ago, Neil saw a bubble of swirling purple lights, and Pedro made it explode. Neil told everyone Foolery was dead, and now believes that was his mistake.",
+     "p": 1
     }
    ]
   },
@@ -939,6 +1008,12 @@
      "cue": "The armory was by the side of the main building",
      "text": "Has an armory with a smithy, a firing range at the wall, and a back room full of weapons and steel armor for high-ranking hunters.",
      "p": 14
+    },
+    {
+     "ch": 7,
+     "cue": "After about an hour, I could finally see the HQ up ahead",
+     "text": "Wrecked: the gate and doors blown out, walls charred, the mess hall caved in, the watchtower toppled into the east wall. Only about a dozen bodies, far fewer than the hundreds who lived there, so the rest of the hunters are missing. Dorms were searched but are mostly intact.",
+     "p": 35
     }
    ]
   },
@@ -1145,6 +1220,12 @@
      "cue": "we stopped at a small town called Tarasville",
      "text": "A small town half a day from HQ where hunters stop on the way west. Where Neil and Oliver hear about the trouble at HQ.",
      "p": 56
+    },
+    {
+     "ch": 7,
+     "cue": "Go to Tarasville, Neil",
+     "text": "Hawthorne says the demons will not attack Tarasville and tells Neil to wait there.",
+     "p": 32
     }
    ]
   },
@@ -1211,6 +1292,12 @@
      "cue": "serving directly under the Regional Council",
      "text": "They answer to a Regional Council, under the High Council.",
      "p": 26
+    },
+    {
+     "ch": 7,
+     "cue": "Where are the rest of the bodies",
+     "text": "Most of the hunters at HQ are unaccounted for after the attack.",
+     "p": 41
     }
    ]
   },
@@ -1240,6 +1327,12 @@
      "cue": "The High Council’s rule is absolute",
      "text": "Rules the World Capital and holds absolute power over its allied countries, each of which has a Regional Council that answers to it. They created the Wolfblades. A hunter can become a Sentinel and guard the Council in Charlemagne.",
      "p": 27
+    },
+    {
+     "ch": 7,
+     "cue": "even the High Council would’ve sent",
+     "text": "Neil says the High Council might have sent Sentinels to hunt Foolery.",
+     "p": 3
     }
    ]
   },
@@ -1354,6 +1447,12 @@
      "cue": "how he could have used magic without a Channeling Stone",
      "text": "Neil says nobody can use magic without a Channeling Stone, or an Arcane Orb for witches.",
      "p": 27
+    },
+    {
+     "ch": 7,
+     "cue": "Hawthorne’s Channeling Stone allows him",
+     "text": "Hawthorne’s stone produces “plasma” magic, a mix of electric and fire.",
+     "p": 78
     }
    ]
   },
@@ -1481,6 +1580,117 @@
      "p": 115
     }
    ]
+  },
+  {
+   "id": "marley",
+   "name": "Nicholas Marley",
+   "type": "character",
+   "aliases": [
+    "Nicholas Marley",
+    "Marley"
+   ],
+   "pron": "NICK-oh-luss MAR-lee",
+   "see": [
+    "pierce",
+    "wolfblade-hq"
+   ],
+   "layers": [
+    {
+     "ch": 6,
+     "cue": "The strongest hunter behind you, Marley",
+     "text": "The strongest hunter at HQ aside from Neil, killed in the attack by a pink laser beam according to Pierce.",
+     "p": 77
+    },
+    {
+     "ch": 7,
+     "cue": "examining the body of Marley",
+     "text": "The second-highest ranking hunter and not much weaker than Neil. A bit of an asshole but not a bad person. His body lies in the middle of HQ.",
+     "p": 66
+    }
+   ]
+  },
+  {
+   "id": "chase-caliber",
+   "name": "Chase Caliber",
+   "type": "character",
+   "aliases": [
+    "Chase Caliber"
+   ],
+   "pron": "CHAYSS KAL-ih-ber",
+   "see": [
+    "oliver",
+    "high-council",
+    "charlemagne"
+   ],
+   "layers": [
+    {
+     "ch": 7,
+     "cue": "Chase Caliber. That totally isn’t his real name",
+     "text": "Called the most powerful Wolfblade and the most powerful human alive, with the rank of Sentinel Ultimum, whose job is to guard the High Council in Charlemagne. Beloved, charming and handsome. Neil finds him fake. Oliver has a poster of him and adores him.",
+     "p": 47
+    }
+   ]
+  },
+  {
+   "id": "leshy",
+   "name": "Leshy",
+   "type": "demon",
+   "aliases": [
+    "Leshy",
+    "Dead Deer"
+   ],
+   "pron": "LESH-ee",
+   "see": [
+    "archdemon"
+   ],
+   "layers": [
+    {
+     "ch": 7,
+     "cue": "Pierce was talking to me about something called a Leshy",
+     "text": "Also called a Dead Deer: a demon like a zombie deer that stands on two legs and lives in the deep forests of the northwest Colonies. Hunters will run into one eventually.",
+     "p": 12
+    }
+   ]
+  },
+  {
+   "id": "mcmason-mark-i",
+   "name": "McMason Mark I",
+   "type": "term",
+   "aliases": [
+    "Mark I"
+   ],
+   "see": [
+    "pierce"
+   ],
+   "layers": [
+    {
+     "ch": 7,
+     "cue": "my very own ‘McMason Mark I!’",
+     "text": "Pierce’s homemade rifle, built from scavenged parts. Firearms were banned after demons stole them, and building one is also against the rules.",
+     "p": 59
+    }
+   ]
+  },
+  {
+   "id": "plasma",
+   "name": "Plasma magic",
+   "type": "term",
+   "aliases": [
+    "plasma"
+   ],
+   "pron": "PLAZ-muh",
+   "see": [
+    "magic",
+    "hawthorne"
+   ],
+   "layers": [
+    {
+     "ch": 7,
+     "cue": "a rare type of magic typically referred to as “plasma.”",
+     "text": "A rare kind of magic, a mix of electric and fire. Very lethal.",
+     "p": 78
+    }
+   ]
   }
  ],
  "timeline": [
@@ -1588,6 +1798,27 @@
    "when": "Day after",
    "text": "Pierce tells them the HQ has fallen.",
    "p": 56
+  },
+  {
+   "ch": 7,
+   "cue": "Speak of the devil",
+   "when": "Morning after Tarasville",
+   "text": "Hawthorne meets them on the road and urges them to hide in Tarasville.",
+   "p": 20
+  },
+  {
+   "ch": 7,
+   "cue": "After about an hour, I could finally see the HQ up ahead",
+   "when": "Same day",
+   "text": "Neil, Oliver and Pierce find the HQ in ruins.",
+   "p": 35
+  },
+  {
+   "ch": 7,
+   "cue": "Hawthorne drew his sword",
+   "when": "Same day",
+   "text": "Neil and Hawthorne fight.",
+   "p": 76
   }
  ]
 }
