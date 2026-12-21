@@ -43,7 +43,7 @@ export async function buildPdf(opts) {
   const textW = page.w - page.inner - page.outer;
 
   const doc = await PDFDocument.create();
-  doc.setTitle("Wolfblades"); doc.setCreator("Wolfblades");
+  doc.setTitle("Wolfblades"); doc.setCreator("Wolfblades"); doc.setAuthor("Jacob Leigh");
   const F = {
     r: await doc.embedFont(StandardFonts.TimesRoman), i: await doc.embedFont(StandardFonts.TimesRomanItalic),
     b: await doc.embedFont(StandardFonts.TimesRomanBold),
@@ -69,7 +69,8 @@ export async function buildPdf(opts) {
   cur.ops.push({ line: true, x1: mid - 28, x2: mid + 28, y: rule });
   const sel = opts.chapters.slice().sort((a, b) => a - b);
   const span = sel.length === 1 ? `Chapter ${sel[0]}` : sel.every((n, k) => k === 0 || n === sel[k - 1] + 1) ? `Chapters ${sel[0]}–${sel[sel.length - 1]}` : `Chapters ${sel.join(", ")}`;
-  centred(span, "i", booklet ? 11 : 13, rule - (booklet ? 26 : 30));
+  centred("by Jacob Leigh", "i", booklet ? 11 : 13, rule - (booklet ? 24 : 28));
+  centred(span, "i", booklet ? 9.5 : 11, rule - (booklet ? 46 : 54));
   centred("A work in progress", "i", booklet ? 9.5 : 11, 64);
 
   // A "word" is one or more styled parts that must stay together (e.g. an italic name plus its comma).

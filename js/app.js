@@ -163,6 +163,7 @@ function homeView() {
   <header class="hero">
     <div class="eyebrow">A work in progress</div>
     <h1>Wolfblades</h1>
+    <div class="byline">by Jacob Leigh</div>
     <p>Read it. Listen to it. And never lose the thread: the companion wiki only knows what you’ve read.</p>
   </header>
   <div class="card">

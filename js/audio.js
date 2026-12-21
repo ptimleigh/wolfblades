@@ -199,7 +199,7 @@ export function play(startS) {
   else startItem(startS ?? sIdx);
   setState("playing");
   if ("mediaSession" in navigator && window.MediaMetadata) {
-    navigator.mediaSession.metadata = new MediaMetadata({ title: `Chapter ${ch}: ${chapter(ch).title}`, artist: "Wolfblades" });
+    navigator.mediaSession.metadata = new MediaMetadata({ title: `Chapter ${ch}: ${chapter(ch).title}`, artist: "Jacob Leigh", album: "Wolfblades" });
   }
 }
 export function pause() {
