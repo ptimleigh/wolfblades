@@ -213,9 +213,11 @@ function readerView(n, startP) {
     <button class="chip-btn" id="rd-aa" aria-label="Text settings">Aa</button>
     <button class="chip-btn" id="rd-listen" aria-pressed="false">▶ Listen</button>
   </div>
+  <div class="paper">
   <header class="chapter-head"><div class="kicker">Chapter ${n}</div><h1>${esc(c.title)}</h1></header>
   ${prev && wiki.chapters[prev.n] ? `<details class="previously"><summary>Previously</summary><p>${esc(wiki.chapters[prev.n].summary)}</p></details>` : ""}
   <article class="prose">${body}</article>
+  </div>
   <nav class="chapter-nav">
     ${prev ? `<a class="btn ghost" href="#/read/${prev.n}">← ${esc(prev.title)}</a>` : "<span></span>"}
     ${next ? `<a class="btn" href="#/read/${next.n}">${esc(next.title)} →</a>` : `<span class="muted small">More chapters coming…</span>`}
@@ -264,7 +266,9 @@ function textSheet() {
     <div class="field"><label for="q-size">Size</label><input id="q-size" type="range" min="0.9" max="1.7" step="0.05" value="${s.size}"></div>
     <div class="field"><label>Theme</label><div class="seg">${["lamplight", "parchment", "night"].map((t) => `<button class="chip-btn" data-theme="${t}" aria-pressed="${s.theme === t}">${t}</button>`).join("")}</div></div>
     <div class="field"><label>Font</label><div class="seg">${["serif", "sans"].map((t) => `<button class="chip-btn" data-font="${t}" aria-pressed="${s.font === t}">${t}</button>`).join("")}</div></div>
+    <div class="field"><label>Journal mode</label><div class="seg"><button class="chip-btn" id="q-journal" aria-pressed="${!!s.journal}">${s.journal ? "On" : "Off"}</button></div></div>
     <div class="field"><label>Underline names</label><div class="seg">${[["all", "every mention"], ["first", "first only"], ["off", "off"]].map(([v, l]) => `<button class="chip-btn" data-terms="${v}" aria-pressed="${s.terms === v}">${l}</button>`).join("")}</div></div>`);
+  $("#q-journal").onclick = () => { set({ journal: !get().journal }); store.applyAppearance(); textSheet(); };
   $("#q-size").oninput = (e) => { set({ size: Number(e.target.value) }); store.applyAppearance(); };
   sheetBody.querySelectorAll("[data-theme]").forEach((b) => b.onclick = () => { set({ theme: b.dataset.theme }); store.applyAppearance(); textSheet(); });
   sheetBody.querySelectorAll("[data-terms]").forEach((b) => b.onclick = () => {
@@ -338,6 +342,7 @@ function settingsView() {
   <div class="field"><label for="size">Text size</label><input id="size" type="range" min="0.9" max="1.7" step="0.05" value="${s.size}"></div>
   <div class="field"><label>Theme</label>${seg("theme", ["lamplight", "parchment", "night"])}</div>
   <div class="field"><label>Font</label>${seg("font", ["serif", "sans"])}</div>
+  ${toggle("journal", "Journal mode", "Shows the story on handwritten, lined journal paper.")}
   <div class="field"><label>Underline names<small>Off turns names into plain text. “In this chapter” still lists everyone.</small></label>${seg("terms", [["all", "every mention"], ["first", "first only"], ["off", "off"]])}</div>
   <h2>Narration</h2>
   ${toggle("recorded", "Use recorded narration", "Uses the narrator voice that comes with the book. Turn off to use your device’s own voice instead.")}
@@ -354,7 +359,7 @@ function settingsView() {
   <div class="field"><label>Walkthrough<small>A quick tour of the reader’s buttons.</small></label><button class="chip-btn" id="tour-again">Replay</button></div>
   <p class="muted small" style="margin-top:2rem">Progress and settings are saved only on this device.</p>`;
   view.querySelectorAll("[data-set]").forEach((b) => b.onclick = () => { set({ [b.dataset.set]: b.dataset.val }); store.applyAppearance(); settingsView(); });
-  view.querySelectorAll("[data-toggle]").forEach((c) => c.onchange = () => { set({ [c.dataset.toggle]: c.checked }); if (c.dataset.toggle === "shield") settingsView(); });
+  view.querySelectorAll("[data-toggle]").forEach((c) => c.onchange = () => { set({ [c.dataset.toggle]: c.checked }); store.applyAppearance(); if (c.dataset.toggle === "shield") settingsView(); });
   $("#size").oninput = (e) => { set({ size: Number(e.target.value) }); store.applyAppearance(); };
   $("#prog").onchange = (e) => {
     const n = Number(e.target.value);
