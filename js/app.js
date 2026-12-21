@@ -208,38 +208,46 @@ function readerView(n, startP) {
   <div class="reader-top">
     <a class="chip-btn" href="#/" aria-label="All chapters">☰</a>
     <span class="spacer"></span>
+    ${get().journal && prev && wiki.chapters[prev.n] ? `<button class="chip-btn" id="rd-prev">Previously</button>` : ""}
     <button class="chip-btn" id="rd-cast">In this chapter</button>
     <button class="chip-btn" id="rd-focus">Focus</button>
     <button class="chip-btn" id="rd-aa" aria-label="Text settings">Aa</button>
     <button class="chip-btn" id="rd-listen" aria-pressed="false">▶ Listen</button>
   </div>
-  <div class="paper">
+  <div class="paper${get().journal ? " paged" : ""}">
+  <button class="pgzone l" id="pz-l" aria-label="Previous page" tabindex="-1"></button><button class="pgzone r" id="pz-r" aria-label="Next page" tabindex="-1"></button>
+  <div class="pgview"><div class="pgsheet">
   <header class="chapter-head"><div class="kicker">Chapter ${n}</div><h1>${esc(c.title)}</h1></header>
   ${prev && wiki.chapters[prev.n] ? `<details class="previously"><summary>Previously</summary><p>${esc(wiki.chapters[prev.n].summary)}</p></details>` : ""}
   <article class="prose">${body}</article>
+  </div></div>
+  <div class="pgfoot"><button class="chip-btn" id="pg-prev" aria-label="Previous page">‹</button><span id="pg-no" aria-live="polite"></span><button class="chip-btn" id="pg-next" aria-label="Next page">›</button></div>
   </div>
   <nav class="chapter-nav">
     ${prev ? `<a class="btn ghost" href="#/read/${prev.n}">← ${esc(prev.title)}</a>` : "<span></span>"}
     ${next ? `<a class="btn" href="#/read/${next.n}">${esc(next.title)} →</a>` : `<span class="muted small">More chapters coming…</span>`}
   </nav>`;
 
-  // Track reading position: advances the spoiler frontier as paragraphs scroll into view.
-  ctx.observer?.disconnect();
-  let maxSeen = -1, timer;
-  ctx.observer = new IntersectionObserver((entries) => {
-    const vis = entries.filter((x) => x.isIntersecting).map((x) => Number(x.target.dataset.i));
-    if (vis.length) { maxSeen = Math.max(maxSeen, ...vis); ctx.topIndex = Math.min(...vis); }
-    clearTimeout(timer);
-    timer = setTimeout(() => { if (maxSeen >= 0) { advance(n, maxSeen); set({ last: { ch: n, p: ctx.topIndex } }); } }, 400);
-  }, { rootMargin: "0px 0px -30% 0px" });
-  view.querySelectorAll(".prose [data-i]").forEach((el) => ctx.observer.observe(el));
-  advance(n, 0);
-
+  ctx.observer?.disconnect(); ctx.pager = null;
   const target = startP ?? (get().last.ch === n ? get().last.p : 0);
   ctx.topIndex = target || 0;
-  if (target > 1) requestAnimationFrame(() => $(`.prose [data-i="${target}"]`)?.scrollIntoView({ block: "start" }));
-  else window.scrollTo(0, 0);
+  if (get().journal) setupPager(n, target || 0);
+  else {
+    // Track reading position: advances the spoiler frontier as paragraphs scroll into view.
+    let maxSeen = -1, timer;
+    ctx.observer = new IntersectionObserver((entries) => {
+      const vis = entries.filter((x) => x.isIntersecting).map((x) => Number(x.target.dataset.i));
+      if (vis.length) { maxSeen = Math.max(maxSeen, ...vis); ctx.topIndex = Math.min(...vis); }
+      clearTimeout(timer);
+      timer = setTimeout(() => { if (maxSeen >= 0) { advance(n, maxSeen); set({ last: { ch: n, p: ctx.topIndex } }); } }, 400);
+    }, { rootMargin: "0px 0px -30% 0px" });
+    view.querySelectorAll(".prose [data-i]").forEach((el) => ctx.observer.observe(el));
+    if (target > 1) requestAnimationFrame(() => $(`.prose [data-i="${target}"]`)?.scrollIntoView({ block: "start" }));
+    else window.scrollTo(0, 0);
+  }
+  advance(n, 0);
 
+  if ($("#rd-prev")) $("#rd-prev").onclick = () => openSheet(`<h2 id="sheet-title">Previously</h2><p>${esc(wiki.chapters[prev.n].summary)}</p>`);
   $("#rd-cast").onclick = () => castSheet(n);
   $("#rd-aa").onclick = textSheet;
   $("#rd-focus").onclick = () => { set({ last: { ch: n, p: ctx.topIndex } }); location.hash = `#/read/${n}/focus`; };
@@ -250,6 +258,96 @@ function readerView(n, startP) {
   syncListenButton(A.status());
   if (A.status().ch === n) highlight(n, A.status().block);
 }
+
+/* Journal mode: the chapter is laid out in CSS columns, one column per journal page, and turned like pages. */
+function setupPager(n, target) {
+  const paper = $(".paper"), pv = $(".pgview"), sheet = $(".pgsheet");
+  const prevCh = chapter(n - 1), nextCh = chapter(n + 1);
+  const G = 48;
+  let W = 0, k = 0, pages = 1, map = [], timer, probe = document.createElement("div");
+  probe.style.cssText = "position:absolute;visibility:hidden;height:var(--lh);width:1px";
+  paper.appendChild(probe);
+  const pager = ctx.pager = { n };
+
+  function measure() {
+    sheet.style.transition = "none"; sheet.style.transform = "none";
+    const x0 = sheet.getBoundingClientRect().left, step = W + G;
+    map = []; let max = 0;
+    sheet.querySelectorAll(".prose [data-i]").forEach((el) => {
+      let rs = [];
+      if (el.tagName === "P" || el.tagName === "H2") { const r = document.createRange(); r.selectNodeContents(el); rs = [...r.getClientRects()].filter((q) => q.width > 0); }
+      if (!rs.length) rs = [el.getBoundingClientRect()];
+      const s = Math.max(0, Math.floor((rs[0].left - x0 + 2) / step));
+      const e = Math.max(s, Math.floor((rs[rs.length - 1].left - x0 + 2) / step));
+      map[Number(el.dataset.i)] = { s, e }; max = Math.max(max, e);
+    });
+    pages = max + 1;
+  }
+  function layout(keep) {
+    const here = keep === false ? target : ctx.topIndex;
+    paper.style.removeProperty("--lh");
+    const lh = Math.max(16, Math.round(probe.getBoundingClientRect().height));
+    paper.style.setProperty("--lh", lh + "px");
+    const top = pv.getBoundingClientRect().top + window.scrollY;
+    const tabs = document.querySelector(".tabs")?.offsetHeight || 0;
+    const pl = document.querySelector(".player"); const plh = pl && !pl.hidden ? pl.offsetHeight : 0;
+    const foot = $(".pgfoot")?.offsetHeight || 44;
+    const avail = innerHeight - top - tabs - plh - foot - 22;
+    const rows = Math.max(6, Math.floor(avail / lh));
+    pv.style.height = rows * lh + "px"; sheet.style.height = rows * lh + "px";
+    W = pv.clientWidth - parseFloat(getComputedStyle(pv).paddingLeft);
+    sheet.style.columnWidth = W + "px"; sheet.style.columnGap = G + "px";
+    measure();
+    const m = map[here]; show(m ? m.s : 0, true);
+  }
+  function show(p, instant) {
+    k = Math.max(0, Math.min(pages - 1, p));
+    sheet.style.transition = instant ? "none" : "";
+    sheet.style.transform = `translateX(${-k * (W + G)}px)`;
+    $("#pg-no").textContent = `${k + 1} / ${pages}`;
+    $("#pg-prev").disabled = $("#pz-l").disabled = k === 0 && !prevCh;
+    $("#pg-next").textContent = k === pages - 1 && nextCh ? "Next chapter ›" : "›";
+    $("#pg-next").disabled = $("#pz-r").disabled = k === pages - 1 && !nextCh;
+    const vis = []; map.forEach((m, i) => { if (m && m.s <= k && m.e >= k) vis.push(i); });
+    if (vis.length) {
+      ctx.topIndex = vis[0];
+      clearTimeout(timer);
+      timer = setTimeout(() => { if (ctx.pager !== pager) return; advance(n, vis[vis.length - 1]); set({ last: { ch: n, p: ctx.topIndex } }); }, 350);
+    }
+  }
+  function turn(d) {
+    if (d < 0 && k === 0) { if (prevCh) location.hash = `#/read/${prevCh.n}`; return; }
+    if (d > 0 && k === pages - 1) { if (nextCh) location.hash = `#/read/${nextCh.n}`; return; }
+    pv.classList.remove("flip-f", "flip-b"); void pv.offsetWidth; pv.classList.add(d > 0 ? "flip-f" : "flip-b");
+    show(k + d);
+  }
+  pager.turn = turn; pager.layout = () => layout(true);
+  pager.showPara = (i) => { const m = map[i]; if (m && !(m.s <= k && m.e >= k)) show(m.s); };
+  $("#pg-prev").onclick = $("#pz-l").onclick = () => turn(-1);
+  $("#pg-next").onclick = $("#pz-r").onclick = () => turn(1);
+  let sx = 0, sy = 0;
+  pv.addEventListener("touchstart", (e) => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
+  pv.addEventListener("touchend", (e) => {
+    const t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) turn(dx < 0 ? 1 : -1);
+  }, { passive: true });
+  layout(false);
+  document.fonts?.ready.then(() => { if (ctx.pager === pager) layout(true); });
+}
+addEventListener("keydown", (e) => {
+  if (!ctx.pager || e.target.closest?.("input, textarea, select") || !sheet.hidden) return;
+  if (e.key === "ArrowRight" || e.key === "PageDown") { e.preventDefault(); ctx.pager.turn(1); }
+  else if (e.key === "ArrowLeft" || e.key === "PageUp") { e.preventDefault(); ctx.pager.turn(-1); }
+});
+let _rl; addEventListener("resize", () => { clearTimeout(_rl); _rl = setTimeout(() => ctx.pager?.layout(), 150); });
+new MutationObserver(() => {
+  clearTimeout(_rl);
+  _rl = setTimeout(() => {
+    if (!ctx.readerCh) return;
+    const j = !!get().journal;
+    if (j !== !!ctx.pager) readerView(ctx.readerCh, ctx.topIndex); else ctx.pager?.layout();
+  }, 120);
+}).observe(document.documentElement, { attributes: true, attributeFilter: ["style", "data-journal", "data-size", "data-font", "data-theme"] });
 
 function castSheet(n) {
   const list = entriesInChapter(n), groups = {};
@@ -407,7 +505,7 @@ function highlight(n, i) {
   if (n !== ctx.readerCh || i < 0) return;
   const el = $(`.prose [data-i="${i}"]`); if (!el) return;
   el.classList.add("speaking");
-  if (get().autoscroll && A.status().state === "playing") el.scrollIntoView({ block: "center", behavior: "smooth" });
+  if (get().autoscroll && A.status().state === "playing") { if (ctx.pager) ctx.pager.showPara(i); else el.scrollIntoView({ block: "center", behavior: "smooth" }); }
 }
 A.on("state", (st) => {
   const on = st.state !== "stopped";
@@ -429,7 +527,7 @@ $("#pl-sleep").onchange = (e) => A.setSleep(e.target.value);
 /* ---------------- router ---------------- */
 function route() {
   closeSheet(); F.close();
-  ctx.observer?.disconnect(); ctx.readerCh = 0;
+  ctx.observer?.disconnect(); ctx.readerCh = 0; ctx.pager = null;
   const [root, arg, sub] = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
   let tab = "home";
   if (!root) homeView();
@@ -439,7 +537,7 @@ function route() {
     if (!guardJump(n)) { history.replaceState(null, "", "#/"); tab = "home"; homeView(); }
     else {
       readerView(n);
-      if (sub === "focus") { ctx.observer?.disconnect(); F.open(n); }  // don't let the text underneath unlock spoilers
+      if (sub === "focus") { ctx.observer?.disconnect(); ctx.pager = null; F.open(n); }  // don't let the text underneath unlock spoilers
       else Tour.maybeStart();
     }
   } else if (root === "wiki") { tab = "wiki"; arg ? entryView(arg) : wikiView(); }

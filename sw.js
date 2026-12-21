@@ -1,5 +1,5 @@
 // Offline support: network-first (so edits to chapters/wiki show up), cache as fallback.
-const CACHE = "wb-v1";
+const CACHE = "wb-v2";
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", (e) => e.waitUntil(
   caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())));
