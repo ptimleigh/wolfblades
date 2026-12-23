@@ -3812,7 +3812,7 @@
   {
    "n": 7,
    "title": "The Fall of the Wolfblades",
-   "words": 5562,
+   "words": 5593,
    "blocks": [
     {
      "t": "h",
@@ -3841,31 +3841,26 @@
     },
     {
      "t": "p",
-     "x": "Everything I do is a mistake.",
-     "h": "9e9ca09ac631"
+     "x": "Everything I do is a mistake. I’m not a leader. I can’t be a leader.",
+     "h": "f50d17357766"
     },
     {
      "t": "br"
     },
     {
      "t": "p",
-     "x": "I never wanted to be a leader. I didn’t want to be the Head Hunter, and I sure as hell don’t want to be the boss. I was fine just being a regular hunter, even the Head Hunter’s deputy. I’m not good at leading other people, yet everyone just somehow expects me to. But, complaining about this now is useless. I have a duty to fulfill, and I will fulfill it.",
-     "h": "bd9ee62baf66"
+     "x": "Pierce had wanted to get something to eat before we set off, but I told him we had no time for that, even though I was pretty hungry too. I just didn’t want to waste any time; if Tom Foolery was still at whatever's left of the HQ, I could catch him and kill him once and for all. But, even if he wasn’t there, as long as there were at least a couple of his goons lingering around, I could get some information out of them. This ordeal could end today, but only if we’re lucky.",
+     "h": "58d23b54166a"
     },
     {
      "t": "p",
-     "x": "Pierce had wanted to get something to eat before we set off, but I told him we had no time for that, even though I was pretty hungry too. I just didn’t want to waste any time; if Tom Foolery was still at whatever's left of the HQ, I could catch up to him and finally end him. But, even if he wasn’t there, as long as there were at least a couple of his goons lingering around, I could get some information out of them.",
-     "h": "be5c16e973bc"
+     "x": "Oliver was sitting behind me on Gloria, and Pierce was riding on a horse of his own close behind me. Oliver and Pierce were deep in conversation, Oliver chattering ceaselessly about the missions we’ve been on this past week and a half. He conveniently left out the part where we ran into Hawthorne, but I can’t exactly blame him for that. Seeing him again brought out a side of me that I’ve been working on keeping down. When I was younger, I used to get irrationally angry, and I would take out my anger on anything close to me. Sometimes, it was demons, but other times it was my fellow hunters or civilians. I’m realizing now that it was those moments of anger that caused the people I was once friends with to drift away from me. It’s time I took some responsibility and stopped wallowing in self pity. The first step of that is going to be killing Tom Foolery and bringing Hawthorne to justice. I would like to do the latter without violence, but if I need to get him into captivity by force, I will.",
+     "h": "4a93508bdb3a"
     },
     {
      "t": "p",
-     "x": "Oliver was sitting behind me on Gloria, and Pierce was riding on a horse of his own close behind me. Oliver and Pierce were deep in conversation, Oliver chattering ceaselessly about the missions we’ve been on this past week and a half. He conveniently left out the part where we ran into Hawthorne, but I can’t exactly blame him for that. Seeing him again brought out a side of me that I’ve been working on keeping down. When I was younger, I used to get irrationally angry, and I would take out my anger on anything close to me. Sometimes, it was demons, but other times it was my fellow hunters or civilians. I’m realizing now that it was those moments of anger that caused the people I was once friends with to drift away from me. For years, I blamed life, or the system, but it’s time I took some responsibility and stopped wallowing in self pity. The first step of that is going to be killing Tom Foolery and bringing Hawthorne to justice. I would like to do the latter without violence, but if I need to get him into captivity by force, I will.",
-     "h": "f12adc9fd675"
-    },
-    {
-     "t": "p",
-     "x": "“Ney, Neil!” Oliver called from behind me, interrupting my thought.",
-     "h": "47b9ba23d2b5"
+     "x": "“Hey, Neil!” Oliver called from behind me, interrupting my thought.",
+     "h": "cd4aed7185b0"
     },
     {
      "t": "p",
@@ -3879,13 +3874,13 @@
     },
     {
      "t": "p",
-     "x": "I decided I would entertain his question, just for a bit. “A Leshy, more commonly referred to as a Dead Deer, is a demon that looks like, you guessed it, a zombie deer standing on two legs.” I spoke flatly, as I paraphrased the entry of my old Demonology book. “They like to dwell in the deep forests in the northwest side of the Colonies. You’ll most likely run into one of those freaky bastards at least once as a Head Hunter. That is, if we don’t die fighting Tom Foolery.”",
-     "h": "c961c1081fc5"
+     "x": "I decided I would entertain his question, just for a bit. “A Leshy, more commonly referred to as a Dead Deer, is a demon that looks like, you guessed it, a zombie deer standing on two legs.” I spoke flatly as I paraphrased the entry of my old Demonology book. “They like to dwell in the deep forests in the northwest side of the Colonies. You’ll most likely run into one of the freaky bastards at least once as a Head Hunter. That is, if we don’t die fighting Tom Foolery.”",
+     "h": "043ede3b62b9"
     },
     {
      "t": "p",
-     "x": "“Do… you really think we’re going to die fighting him?” Oliver asked, his mood suddenly dropping.",
-     "h": "5d32f57c2213"
+     "x": "“Do… you really think we’re going to lose?” Oliver asked, his mood suddenly dropping. “Don’t you think you can take him?”",
+     "h": "c48bc756795f"
     },
     {
      "t": "p",
@@ -3897,13 +3892,13 @@
     },
     {
      "t": "p",
-     "x": "After that conversation, Oliver and Pierce became notably quiet, save for Pierce having occasional coughing fits. I don’t think he’s had anything to drink for a while, and I’d guess he hasn’t eaten anything, either.",
-     "h": "bb10c6af3ee9"
+     "x": "After that conversation, Oliver and Pierce became notably quiet, save for Pierce having occasional coughing fits. I don’t think he’s had anything to drink for a while.",
+     "h": "053e961cadd0"
     },
     {
      "t": "p",
-     "x": "We were only an hour or two away from the headquarters, which was indicated by us entering the dense forest that surrounded it. It wasn’t that long ago that I stood off against Blackhound in this forest, yet it feels like an eternity. Considering our current situation, there’s no doubt in my mind that Blackhound was sent by Tom Foolery and Hawthorne.",
-     "h": "23f17913583a"
+     "x": "We were only an hour or two away from the headquarters, which I knew because we had just entered the dense forest that surrounded it. It wasn’t that long ago that I stood off against Blackhound in this forest, yet it feels like that was an eternity ago. Now that I look back at it, there’s no doubt in my mind that Blackhound was sent by Tom Foolery and Hawthorne.",
+     "h": "c342a8df6e61"
     },
     {
      "t": "p",
@@ -3932,18 +3927,18 @@
     },
     {
      "t": "p",
-     "x": "“Let’s not kid each other, Corny.” Hawthorne stopped smiling, and his face suddenly became grim. “It’s true, I did send Ronin after you, and I did trick you into thinking another demon was at Alextown. You have to understand though, I was just following orders. I don’t want you to die, Neil, you know that. I don’t want anyone to die.”",
-     "h": "022a816010d5"
+     "x": "“Let’s not kid each other, Corny.” Hawthorne stopped smiling, and his face suddenly became grim. “Yes, I did send Ronin after you. You have to understand though, I was just following orders. I don’t want you to die, Neil, you know that. I don’t want anyone to die.”",
+     "h": "b8cefaef29c2"
     },
     {
      "t": "p",
-     "x": "“I agree,” I replied. “We shouldn’t kid each other, so don’t act like you still think there’s a chance for us to become friends again.”",
-     "h": "b4eede79bceb"
+     "x": "“I agree,” I replied. “We shouldn’t kid each other, so don’t act like you still think there’s a chance for us to become friends again.” I didn’t even fully believe the words that came out of my mouth. I do want us to become friends again, but I’ve accepted that chance is likely long gone.",
+     "h": "f9b434a57b5a"
     },
     {
      "t": "p",
-     "x": "Hawthorne looked away, flinching at the last thing I said. “I do, though. Look, I know you’re trying to go back to the HQ, but I’m telling you right now, don’t.” Hawthorne looked back up at me. “There’s a better option, one where you three survive what’s about to happen.”",
-     "h": "827f304e83b2"
+     "x": "Hawthorne looked away, flinching at the last thing I said. “I do, though. Look, I know you’re trying to get back to the HQ, but I’m telling you right now, don’t.” Hawthorne looked back up at me. “There’s a better option, one where you three survive what’s about to happen.”",
+     "h": "a5e50284c08f"
     },
     {
      "t": "p",
@@ -3952,8 +3947,8 @@
     },
     {
      "t": "p",
-     "x": "“Settlements across the Colonies will be overrun by demons. Eventually, even Alcuin will fall. When that happens, society will change forever, and for the better.” Hawthorne began smiling again. His eyes glimmered with hope. “When the demons take over the Colonies, they’ll spare the townspeople, anyone that doesn’t fight back. Eventually, humans and demons will learn to unite as one. And if that must be done by force, I believe that is okay. Because the payoff is peace; a chance to end this eternal war.”",
-     "h": "7d17ca3505c0"
+     "x": "“Settlements across the Colonies will be overrun by demons. Eventually, even Alcuin will fall. When that happens, society will change forever, and for the better.” Hawthorne began smiling again. His eyes glimmered with hope. “When the demons take over the Colonies, they’ll spare the townspeople, anyone that doesn’t fight back. Eventually, through heavy guidance, humans and demons will learn to unite as one. And if that must be done by force, I believe that is okay. Because the payoff is peace; a chance to end this eternal war.”",
+     "h": "c67a5d9529b4"
     },
     {
      "t": "p",
@@ -3967,8 +3962,8 @@
     },
     {
      "t": "p",
-     "x": "“Demons are evil.” I hissed. “They are born from human souls that have been corrupted, which makes them inherently wicked. Demons want nothing but death for humanity. I kill the wicked.”",
-     "h": "2b4b709fdd96"
+     "x": "“Demons are evil.” I hissed. “They’re corrupted souls created to hate, which makes them inherently wicked. Demons want nothing but death for humanity. I kill the wicked.”",
+     "h": "af1c0cc13c9d"
     },
     {
      "t": "p",
@@ -3985,8 +3980,8 @@
     },
     {
      "t": "p",
-     "x": "After about an hour, I could finally see the HQ up ahead. As I got closer, I was able to assess the sheer devastation Foolery’s army wrought. The front gate was annihilated, and the doors, which had holes blown in them, were thrown off of their hinges and lay on the ground within the walls of the HQ. Several chunks of the wall were destroyed and charred black, and many of the trees surrounding the HQ were toppled and destroyed. The main building of the HQ was toppled as well, though the damage there was not as great as the damage on the walls. However, it appeared that the mess hall in its entirety was caved in. On the ground, black marks of soot stained the dirt along with patches of blood. There were a couple corpses, too, but I tried not to look at those.",
-     "h": "363adeb96976"
+     "x": "After about an hour, I could finally see the HQ up ahead. As I got closer, I was able to assess the sheer devastation Foolery’s army wrought. The entire front gate was utterly devastated, and the doors, which had holes blown in them, were thrown off of their hinges and lay on the ground within the walls of the HQ. Several chunks of the wall were destroyed and charred black, and many of the trees surrounding the HQ were toppled and broken. The main building of the HQ was heavily damaged as well, though the damage there was not as great as the damage on the walls. However, it appeared that the mess hall in its entirety was caved in. On the ground, black marks of soot stained the dirt along with patches of blood. There were a couple corpses, too, but I tried not to look at those.",
+     "h": "f688f436cc41"
     },
     {
      "t": "p",
@@ -4000,8 +3995,8 @@
     },
     {
      "t": "p",
-     "x": "I was at a loss for words. I wondered, if I was there, could we fend off the invasion? The truth is, we probably wouldn’t. The second-highest ranking hunter, Nicholas Marley, apparently stood no chance against the army, and he’s not that much weaker than me. I could faintly see his body in the middle of the HQ.",
-     "h": "26004820f7af"
+     "x": "I was at a loss for words. I wondered, if I was there, could we have fended off the invasion? Probably not. The second-highest ranking hunter, Nicholas Marley, apparently stood no chance against the army, and he’s not that much weaker than me. I could faintly see his body in the middle of the HQ.",
+     "h": "0a07d6b8b2c6"
     },
     {
      "t": "p",
@@ -4015,23 +4010,28 @@
     },
     {
      "t": "p",
-     "x": "Within the walls, a couple Wolfblade corpses could be seen, but not as many as I thought. The bodies seemed to have suffered all sorts of damage, from burning, to being mangled, to being slashed. The question I kept asking myself was: Where are the rest of the bodies? There are usually hundreds of Wolfblades in the HQ at a time, but I’ve only counted about a dozen bodies. I doubt the rest of them escaped, but they certainly aren’t dead.",
-     "h": "f9ce79e4edb1"
+     "x": "Within the walls, a couple Wolfblade corpses could be seen, but not as many as I thought. The bodies seemed to have suffered all sorts of damage, from burning, to being mangled, to being slashed. The question I kept asking myself was: Where are the rest of the bodies? There are usually hundreds of Wolfblades in the HQ at a time, but I’ve only counted about a dozen bodies. I doubt the rest of them escaped, but they certainly aren’t dead. That gives me a lot of relief, that we still may be able to save the rest of them. I can redeem myself, afterall.",
+     "h": "f9eeaee69d36"
     },
     {
      "t": "p",
-     "x": "Oliver threw up once more after seeing some of the bodies up close, even though I advised him to look away. Pierce wasn’t saying much, which I expected. He and I were trying to determine the identities of the bodies, which was the only time he would speak. We were specifically trying to see if Winny was among the corpses, but luckily we haven’t seen her so far. Pierce was also looking for Danielle, but I told him that I thought it was likely that she managed to escape. I partially believed that to be honest; Danielle is a very powerful witch, but too many demons with Arches in the mix could overwhelm her, especially with her advanced age for a Wolfblade.",
-     "h": "d29148fc0be2"
+     "x": "Oliver threw up once more after seeing some of the bodies up close, even though I advised him to look away. Pierce wasn’t saying much, which I expected. He and I were trying to determine the identities of the bodies, which was the only time he would speak. We were specifically trying to see if Winny was among the corpses, but luckily we haven’t seen her so far. Pierce was also looking for Danielle, but I told him that I thought it was likely that she managed to escape. I partially believed that, to be honest; Danielle is a very powerful witch, but too many demons alongside Arches in the mix could overwhelm her, especially with her advanced age for a Wolfblade.",
+     "h": "1318e8e261c6"
     },
     {
      "t": "p",
-     "x": "After thoroughly checking the yard, we went our way over to the main building to check for survivors. There weren’t any in the yard, and we counted seven visible human corpses, and one horse corpse. There could be more buried under rubble, but we didn’t have the strength, or even motivation, to try and move it. As I stated before, the mess hall of the central building completely caved in, and the watchtower that sat atop the building was toppled over, crashing into the east side of the wall and breaking it down. Miraculously, the dorms were mostly intact, but all of the doors were open, leading me to believe the demons searched each room before leaving. Still, we decided to search them anyway just in case someone was hiding out in one of the rooms.",
-     "h": "50ade17be818"
+     "x": "After thoroughly checking the yard, we went our way over to the main building to check for survivors, as there weren’t any in the yard. We counted seven visible human corpses, and one horse corpse. There could be more buried under rubble, but we didn’t have the strength, or even the motivation, to try and move it.",
+     "h": "1fe780bf36a3"
     },
     {
      "t": "p",
-     "x": "I still don’t understand it; where did they all go? All these hunters, all in one place, and only a fraction of them died during the raid. I don’t doubt many of them escaped, hell, even Pierce did, but I find it hard to believe most of them did. Were they abducted? Why would demons need humans alive? Unless they planned on killing them all together so they could all become demons in the same time and place. That wouldn’t fit in with what Hawthorne was talking about, though. Demons and humans working together? Sure, the notion sounds nice, but it just can’t happen. Especially not by conquering the Colonies and killing whoever fights back. He’s being manipulated, he just doesn’t realize it. Could it be that the demons captured the Wolfblades to sacrifice them?",
-     "h": "05f33cb14fb5"
+     "x": "As I stated before, the mess hall of the central building completely caved in, and the watchtower that sat atop the building was toppled over, crashing into the east side of the wall and breaking it down. Miraculously, the dorms were mostly intact, but all of the doors were open, leading me to believe the demons searched each room before leaving. Still, we decided to search them anyway just in case someone was hiding out in one of the rooms.",
+     "h": "c8f9b47b0e3b"
+    },
+    {
+     "t": "p",
+     "x": "I still don’t understand it; where did they all go? All these people, all in one place, and only a fraction of them died during the raid. I don’t doubt many of them escaped; hell, even Pierce managed to get out, but I find it hard to believe most of them did. Were they abducted? Why would demons need humans alive? Unless they planned on killing them all together so they could all become demons in the same time and place. That wouldn’t fit in with what Hawthorne was talking about, though. Demons and humans working together? Sure, the notion sounds nice, but it just can’t happen. Especially not by conquering the Colonies and killing whoever fights back. He’s being manipulated, he just doesn’t realize it. Could it be that the demons captured the Wolfblades to sacrifice them?",
+     "h": "8faf01cf468c"
     },
     {
      "t": "p",
@@ -4045,13 +4045,18 @@
     },
     {
      "t": "p",
-     "x": "Upon finding Oliver’s dorm, the most notable damage was a large poster that was presumably once on his wall that was now on the floor ripped to shreds. I could vaguely recognize the face on the poster, and it disgusted me. Chase Caliber. That totally isn’t his real name, but he’d never admit that. Chase Caliber is the single most powerful Wolfblade and by extension the most powerful human being on this planet. His rank is called the Sentinel Ultimum, meaning his primary job is to protect the High Council in Charlemagne. Everyone loves him, but only because he’s charming, handsome, strong, and overall a nice guy. Personally, I don’t like him; something about him just feels so fake, like all that kindness is an act, and he’s just a character being played.",
-     "h": "9cee2977ce2e"
+     "x": "Upon finding Oliver’s dorm, the most notable damage was a large poster that was presumably once on his wall that was now on the floor ripped to shreds. I could vaguely recognize the face on the poster, and it disgusted me. Chase Caliber. That totally isn’t his real name, but he’d never admit that. Chase Caliber is the single most powerful Wolfblade and by extension the most powerful human being on this planet. His rank is called the Sentinel Ultimum, meaning his primary job is to protect the High Council in Charlemagne. Everyone loves him, but only because he’s charming, handsome, strong, and nice. I guess those are good reasons, but still, I don’t like him. Something about him just feels so fake, like all that kindness is an act and he’s just a character being played.",
+     "h": "ce76f05cf6a3"
     },
     {
      "t": "p",
-     "x": "Oliver ran over to his decimated poster, loudly whining about how much he loved that oversized piece of parchment. Upon realizing that the man on the poster was Chase Caliber, Pierce let out a hearty laugh, which I hadn’t heard from him in quite a long time. I let out a smile as well, and for a moment, it felt like all my sorrows simply didn’t exist.",
-     "h": "13b94b8217cb"
+     "x": "Oliver ran over to his decimated poster, loudly whining about how much he loved that oversized piece of parchment. Upon realizing that the man on the poster was Chase Caliber, Pierce let out a hearty laugh, which I hadn’t heard from him in quite a long time. I couldn’t help but smile as well.",
+     "h": "ebadc95e0088"
+    },
+    {
+     "t": "p",
+     "x": "During that moment, I managed to forget all about my sorrows.",
+     "h": "7c47544f7c7d"
     },
     {
      "t": "p",
@@ -4065,8 +4070,8 @@
     },
     {
      "t": "p",
-     "x": "“Chase Caliber is a hero!” Oliver protested. “He fights the White Death and the Skeleton God! Demons have nightmares about meeting Chase Caliber, but humans can only dream about it!” Oliver paced around the hall as he continued his praise.",
-     "h": "2342a870b19f"
+     "x": "“Chase Caliber is a hero!” Oliver protested. “He fights the White Death and the Skeleton God! Demons have nightmares about meeting Chase Caliber, but humans dream about it!” Oliver paced around the hall as he continued his praise.",
+     "h": "2880b96870e5"
     },
     {
      "t": "p",
@@ -4110,13 +4115,13 @@
     },
     {
      "t": "p",
-     "x": "“At least you have a weapon to protect yourself.” I sighed. In truth, I thought it was kind of badass, constructing your own rifle out of parts, but it definitely breaks a ton of rules and could prove to be dangerous. Suddenly, I remembered something else he said. “Wait, Pierce, you said you have an arcanology book?”",
-     "h": "f86f2a132abe"
+     "x": "“At least you have a weapon to protect yourself.” I sighed. Because this situation is dire, I would allow him to carry that thing around, but I worry about how stable or even safe it is to use. Suddenly, I remembered something else he said. “Wait, Pierce, you said you have an arcanology book?”",
+     "h": "0f35318c9dc6"
     },
     {
      "t": "p",
-     "x": "“Yep, and I know fer a fact you weren’t payin’ attention when you learned that, Neils. Of course, I understand why you’d-”",
-     "h": "2128009bd954"
+     "x": "“Yep, and I know ‘fer a fact you weren’t payin’ attention durin’ that class, Neils. Of course, I understand why you’d-”",
+     "h": "5498de43ca1d"
     },
     {
      "t": "p",
@@ -4125,16 +4130,16 @@
     },
     {
      "t": "p",
-     "x": "“Oh, totally!”",
-     "h": "05fc5de1ed12"
+     "x": "“Totally!” Oliver replied cheerfully.",
+     "h": "09c13d8d96bb"
     },
     {
      "t": "br"
     },
     {
      "t": "p",
-     "x": "The rest of the rooms had nothing of note, and had no survivors either. In the end, all we really brought from our rooms was spare clothes, toiletries, and all of that stuff from Pierce’s backpack of horrors. The plan was to head to Treal or Erikton and contact the scouts there to spread the word about the HQ’s destruction.",
-     "h": "2a0560f0a5d1"
+     "x": "The rest of the rooms had nothing of note, and had no survivors either. In the end, all we really brought from our rooms were spare clothes, toiletries, and all of that stuff from Pierce’s backpack of horrors. The plan was to head to Treal or Erikton and contact the scouts there to spread the word about the HQ’s destruction.",
+     "h": "d99992e8724c"
     },
     {
      "t": "p",
@@ -4163,13 +4168,13 @@
     },
     {
      "t": "p",
-     "x": "“WHERE THE HELL ARE THEY, HAWTHORNE?!” My walk picked up into a run, and before I knew it, Chione was drawn and was brimming with a blue light.",
-     "h": "6f60ad497861"
+     "x": "“WHERE THE HELL ARE THEY, HAWTHORNE?!” My walk picked up into a run, and before I knew it, Chione was in my hand and was brimming with a blue light.",
+     "h": "601e6eb6e523"
     },
     {
      "t": "p",
-     "x": "“Crap… Neil, just listen! I can explain everything, just calm down!” Hawthorne backed away, nervousness spreading across his face.",
-     "h": "656a177c0414"
+     "x": "“Crap… Neil, just listen! I can explain everything, just calm down!” Hawthorne backed away, his face painted with fear.",
+     "h": "11f2a4f38159"
     },
     {
      "t": "p",
@@ -4188,8 +4193,8 @@
     },
     {
      "t": "p",
-     "x": "“Fine! I didn’t want this to get violent, Neil!” Hawthorne drew his sword, a longsword similar to my own, that brimmed with a yellow glow. He pointed his blade at my face. “If you want to fight, I’ll fight you!” He and I have fought quite a bit over the years, so I’m well aware of how he fights and what kind of techniques he uses. Usually, I’m very strategic when it comes to battling Hawthorne, but I’m not exactly in the best headspace for that.",
-     "h": "8e049d69a767"
+     "x": "“Fine! I didn’t want this to get violent, Neil!” Hawthorne drew his sword, a longsword similar to my own, that brimmed with a yellow glow. He pointed his blade at my face. “If you want to fight, I’ll fight you!” He and I have fought quite a bit over the years, so I’m well aware of the techniques he uses in battle. Usually, I’m very strategic when it comes to dueling Hawthorne, but I’m not exactly in the best headspace for that.",
+     "h": "c4c9fb432634"
     },
     {
      "t": "p",
@@ -4198,8 +4203,8 @@
     },
     {
      "t": "p",
-     "x": "Hawthorne, as expected, held up his weapon vertically to block my attack. Our swords clashed, and Chione’s glowing blue light that outlined its blade mixed with the yellow glow of Hawthorne’s longsword. Hawthorne’s Channeling Stone allows him to use a rare type of magic typically referred to as “plasma.” It’s a mix between electric and fire magic, and it’s very lethal. Hawthorne hasn’t used it much against me, but only because he’s never actually wanted to kill me. We held our position for a few moments as the both of us pushed back against each other.",
-     "h": "4bdacba2421d"
+     "x": "Hawthorne, as expected, held up his weapon vertically to block my attack. Our swords clashed, and Chione’s glowing blue light that outlined its blade mixed with the yellow glow of Hawthorne’s longsword. Hawthorne’s Channeling Stone allows him to use a rare type of magic typically referred to as “plasma.” It’s a mix between electric and fire magic, and it’s very lethal. Hawthorne hasn’t used it much against me, but only because he’s never actually wanted to kill me. We held our position for a few moments as the both of us pushed against each other.",
+     "h": "3b7ef1b086a4"
     },
     {
      "t": "p",
@@ -4223,6 +4228,11 @@
     },
     {
      "t": "p",
+     "x": "RUN AWAY. GET OUT OF THE WAY. RUN. That damn voice was screaming inside of my head again.",
+     "h": "93fc4635a4ca"
+    },
+    {
+     "t": "p",
      "x": "I quickly pulled Chione back, lowering it to where it pointed to the ground, and took a step away from Hawthorne, who now had a dangerously grim look plastered on his face.",
      "h": "33001df25339"
     },
@@ -4243,13 +4253,13 @@
     },
     {
      "t": "p",
-     "x": "“I will kill you if I have to, Neil.” Hawthorne snarled. He glared at me, his face scrunched up in anger. “I truly don’t want to, but it’s clear to me that if I don’t defend myself, you’ll end up killing me. Drop your sword right now and let me go, or else I’ll kill you.”",
-     "h": "4c337c1a6741"
+     "x": "“I will kill you if I have to, Neil.” Hawthorne snarled. He glared at me, his face scrunched up in anger. “I truly don’t want to, but it’s clear to me that if I don’t defend myself, you’ll end up killing me instead. Drop your sword right now and let me go, or else I will eliminate you.”",
+     "h": "cb600996bdd1"
     },
     {
      "t": "p",
-     "x": "I glared at Hawthorne for a few moments, considering my options. I reached my hand, the one holding Chione, out, and dropped the blade at my feet. It fell to the hard dirt with a clatter, immediately losing its blue glow. I lowered my arms, letting them dangle.",
-     "h": "806a2bb03996"
+     "x": "I glared at Hawthorne for a few moments, considering my options. I reached the hand holding Chione out, and dropped the blade at my feet. It fell to the hard dirt with a clatter, immediately losing its blue glow. I lowered my arms, letting them dangle.",
+     "h": "36f0768d0687"
     },
     {
      "t": "p",
@@ -4258,8 +4268,8 @@
     },
     {
      "t": "p",
-     "x": "I quickly glanced over at Oliver and Pierce, suddenly remembering that I left them over by the entrance to the HQ. It seems they had started to follow me, but stopped a few dozen yards from me. Oliver was clutching his left arm with his right hand; something he always does when he’s nervous, and Pierce was fidgeting with his hands. Both of them looked anxious. Subtly, I narrowed my eyebrows and shook my head to them. I looked back at Hawthorne and took a step backward.",
-     "h": "c46f7d6d3cbb"
+     "x": "I quickly glanced over at Oliver and Pierce, suddenly remembering that I left them over by the entrance to the HQ. It seems they had started to follow me, but stopped a few dozen yards from where I am. Oliver was clutching his left arm with his right hand; something he always does when he’s nervous, and Pierce was fidgeting with his hands. Both of them looked anxious. Subtly, I narrowed my eyebrows and shook my head to them. I looked back at Hawthorne and took a step backward.",
+     "h": "2b3e3b20881b"
     },
     {
      "t": "p",
@@ -4273,13 +4283,13 @@
     },
     {
      "t": "p",
-     "x": "…Corny.” Hawthorne turned his head to give me one last look, only to see me a few feet from him. I collided with him with as much force as I could muster, tackling him, along with me, to the ground.",
-     "h": "1e7678b0b474"
+     "x": "“…Corny.” Hawthorne turned his head to give me one last look, only to see me a few feet from him. I collided with him with as much force as I could muster, tackling him, along with me, to the ground.",
+     "h": "0151db178741"
     },
     {
      "t": "p",
-     "x": "“Gah!” He shouted upon hitting his back on the hard dirt. I put my full weight into my knee on his left arm, preventing him from drawing his sword. I then stomped his right arm, causing the Travel Orb to fly out of his hand and roll away. Then, balling both of my hands into fists, I began to punch. I relentlessly rained down blow after blow on Hawthorne’s face. Blood flew from his mouth and his nose, flying in every direction. I could feel my teeth clenched, grinding in rage. My fists hurt from how tightly I was squeezing them. I stared into Hawthorne’s face as it got bloodier and bloodier. I stared into his piercing green eyes. His scared green eyes.",
-     "h": "b3b8754539e5"
+     "x": "“Gah!” He shouted upon hitting his back on the hard dirt. I put my full weight into my knee and slammed his right arm, preventing him from drawing his sword. I then stomped his left arm with my boot, causing the Travel Orb to fly out of his hand and roll away. Then, balling both of my hands into fists, I began to punch. I relentlessly rained down blow after blow on Hawthorne’s face. Blood flew from his mouth and his nose, flying in every direction. I could feel my teeth clenched, grinding in rage. My fists hurt from how tightly I was squeezing them. I stared into Hawthorne’s face as it got bloodier and bloodier. I stared into his piercing green eyes. His scared green eyes.",
+     "h": "3b38eb77f77e"
     },
     {
      "t": "p",
@@ -4323,8 +4333,8 @@
     },
     {
      "t": "p",
-     "x": "Something huge hit the ground in front of Hawthorne, blasting dirt and dust in all directions. From what I could tell, it appeared to have leapt from the top of the HQ. As the dust cleared, the large object became clear; a demon in a purple suit. It appeared as a very muscular human, except its skin was a gross shade of green, and its head almost entirely consisted of a huge maw. The demon slowly stood up, standing at about seven feet tall. Its head was facing me, making me wonder how it sees with its lack of eyes.",
-     "h": "bc8888e88eae"
+     "x": "Something huge hit the ground in front of Hawthorne, blasting dirt and dust in all directions. From what I could tell, it appeared to have leapt from the top of the HQ. As the dust cleared, the large object became visible. It was a demon in a purple suit. It appeared as a very muscular human, except its skin was a gross shade of green. Its head almost entirely consisted of a huge maw with large exposed teeth that were horribly crooked and asymmetrical. The demon slowly stood up, standing at about seven feet tall. Its head was facing me, making me wonder how it sees with its lack of eyes.",
+     "h": "7d8adc3462b2"
     },
     {
      "t": "p",
@@ -4343,13 +4353,13 @@
     },
     {
      "t": "p",
-     "x": "“Hear me now, wolves!” The demon shouted. Its voice was deep and monstrous. “You three are but flies to us, and soon enough, you will be swatted. We have taken the Wolfblades that resided within this headquarters into our captivity, and they will never see the light of day ever again. You have lost. Accept your futility, and embrace the new world that is to be brought about.” The demon crouched down, suddenly springing from the ground, leaping several feet towards the gate of the HQ. He leapt again, and again until he finally disappeared from view into the forest.",
-     "h": "4ba67efe1ae0"
+     "x": "“Hear me now, wolves!” The demon shouted. Its voice was deep and monstrous. “You three are but flies to us, and soon enough, you will be swatted. We have taken the Wolfblades that resided within this headquarters into our captivity, and they will never see the light of day ever again. You have lost. Accept your futility, and embrace the new world that is to be brought about.” The demon crouched down, and suddenly sprang from the ground, leaping several feet towards the gate of the HQ. He leapt again, and again until he finally disappeared from view into the forest.",
+     "h": "fdb7eeb53918"
     },
     {
      "t": "p",
-     "x": "By now, the acid dissipated, and all that remained was a giant ditch in the ground in front of me. I made my way around the ditch, picking up Chione and sheathing it. I then turned to Pierce and Oliver, walking over to them. I wasn’t sure what to say at that moment; all I could do was stare at the ground in reflection.",
-     "h": "98f65ec7e367"
+     "x": "By now, the acid had dissipated, and all that remained was a giant ditch in the ground in front of me. I made my way around the ditch, picking up Chione and sheathing it. I then turned to Pierce and Oliver, walking over to them. I wasn’t sure what to say at that moment; all I could do was stare at the ground in reflection.",
+     "h": "0b800b981458"
     },
     {
      "t": "p",
@@ -4363,13 +4373,13 @@
     },
     {
      "t": "p",
-     "x": "“Hmm…” Pierce dropped his backpack to the ground and opened it, pulling out the Demonology encyclopedia. He fished through it, looking intently at the pages of demon entries. “Here we go! I think what we just saw was the Maw of the Marsh. An Arch that’s described as bein’ seven feet tall with green skin, three fingers, and a face consistin’ only of a strong mouth. He hides in the water, leaping out to attack prey and spit acid vomit at them. I guess he ain’t doin’ that much anymore.”",
-     "h": "b21794e371b4"
+     "x": "“Hmm…” Pierce dropped his backpack to the ground and opened it, pulling out the Demonology encyclopedia. He fished through it, looking intently at the pages of demon entries. “Here we go! I think what we just saw was the Maw of the Marsh. An Arch that’s described as bein’ seven feet tall with green skin, three fingers, and a face consistin’ only of a strong mouth. He hides in the water, leaping out to attack prey and spit acid vomit at them. I guess he ain’t doin’ much hiding anymore.”",
+     "h": "888cb5287d5a"
     },
     {
      "t": "p",
-     "x": "“He was right,” I muttered, still staring at the ground. “We lost. The Wolfblades are wiped out, and Foolery’s in control now. And it’s all my fault. I screwed up, and now it’s too late.”",
-     "h": "e9ad6e83e29b"
+     "x": "“He was right,” I said, still staring at the ground. “We lost. The Wolfblades are wiped out, and Foolery’s in control now. And it’s all my fault. I screwed up, and now it’s too late.”",
+     "h": "2d43008053cf"
     },
     {
      "t": "p",
@@ -4383,8 +4393,8 @@
     },
     {
      "t": "p",
-     "x": "I shook my head. “I’m supposed to be a leader to all of you. It’s my duty to protect you. I failed to do that… which means I’m not cut out to be a leader.”",
-     "h": "2b37445a66e4"
+     "x": "I shook my head. “I’m supposed to be a leader to all of you. It’s my duty to protect you. I failed. I’m… not cut out to be a leader.”",
+     "h": "da746f54d2f4"
     },
     {
      "t": "p",
@@ -4398,8 +4408,8 @@
     },
     {
      "t": "p",
-     "x": "Pierce continued, “You don’t ask for help! You push away the people that matter to you! And you bottle up all that rage a’ yours, and when it breaks out, you end up hurtin’ someone you never meant to hurt. Goddamn it, Neil, you’re always either in a perpetual state of self-pity, or you’re blamin’ everyone but yourself!”",
-     "h": "02effc2844c7"
+     "x": "Pierce continued, “You don’t ask for help! You push away the people that matter to you! And you bottle up all that rage a’ yours, and when it breaks out, you end up hurtin’ someone you never meant to hurt. Goddamn it, Neil, you’re always either in a state of self-pity, or you’re blamin’ everyone but yourself!”",
+     "h": "10a7c818b200"
     },
     {
      "t": "p",
@@ -4408,8 +4418,8 @@
     },
     {
      "t": "p",
-     "x": "“Neil Chapman, I swear to everything I love, if you say ‘I’m sorry,’ I will slug that face of yours. Accept it. This whole thing ain’t just because of you. It’s because of Tom Foolery and his demons, and because of Alexander, who failed to protect us and to teach you how to be a good leader.”",
-     "h": "90f0ca433b94"
+     "x": "“Neil Chapman, I swear to everything I love, if you say ‘I’m sorry,’ I will slug that face of yours. Accept it. This whole thing ain’t just because of you. It’s because of Tom Foolery and his demons, and because of Alexander, who wasn’t even around when we got attacked! He was the one who failed to protect us and, and he failed to teach you what it meant to be a leader.”",
+     "h": "6b2197df2891"
     },
     {
      "t": "p",

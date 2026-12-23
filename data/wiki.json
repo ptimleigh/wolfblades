@@ -114,13 +114,13 @@
      "ch": 7,
      "cue": "Hawthorne pointed his sword in my direction",
      "text": "Dodges a plasma beam, surrenders his sword to protect Oliver and Pierce, then tackles Hawthorne and beats him nearly unrecognizable until Pierce and Oliver pull him off. Afterwards he blames himself for the HQ’s fall.",
-     "p": 84
+     "p": 86
     },
     {
      "ch": 7,
      "cue": "Alright,” I said, finding myself smiling",
      "text": "Pierce tells him to stop blaming himself or everyone else and to accept help. Neil agrees to go to Alcuin.",
-     "p": 126
+     "p": 128
     }
    ]
   },
@@ -185,13 +185,13 @@
      "ch": 7,
      "cue": "Oliver was sitting behind me on Gloria",
      "text": "Rides with Neil and Pierce, chatty and cheerful to Neil’s irritation. He is sick at the sight of the bodies. At HQ his poster of a famous hero is found torn up, and he blushes at being teased for his crush.",
-     "p": 9
+     "p": 8
     },
     {
      "ch": 7,
      "cue": "Like Chase Caliber!” Oliver blurted",
      "text": "Helps pull Neil off Hawthorne, in tears, and hopes Chase Caliber will come to help.",
-     "p": 123
+     "p": 125
     },
     {
      "ch": 8,
@@ -238,13 +238,13 @@
      "ch": 7,
      "cue": "Pierce had wanted to get something to eat",
      "text": "Wounded and hungry, he returns to HQ with Neil. He shows he has a backpack of cookbooks, medical books, arcanology books and a homemade rifle built from scavenged parts.",
-     "p": 8
+     "p": 7
     },
     {
      "ch": 7,
      "cue": "Hmm…” Pierce dropped his backpack",
      "text": "Identifies the demon from Neil’s Demonology book. Then he tells Neil he pushes people away, bottles up rage and swings between self-pity and blame, and that the Wolfblades can still be saved. Insists they go to Alcuin.",
-     "p": 111
+     "p": 113
     },
     {
      "ch": 8,
@@ -292,7 +292,7 @@
      "ch": 7,
      "cue": "Alexander, who apparently was nowhere to be found",
      "text": "Was away from HQ during the attack and his whereabouts are unknown. Pierce says he failed to protect them or teach Neil how to lead.",
-     "p": 125
+     "p": 127
     }
    ]
   },
@@ -321,7 +321,7 @@
      "ch": 7,
      "cue": "Pierce was also looking for Danielle",
      "text": "Not among the bodies. Neil thinks she probably escaped.",
-     "p": 42
+     "p": 41
     }
    ]
   },
@@ -383,19 +383,19 @@
      "ch": 7,
      "cue": "Speak of the devil",
      "text": "Waits on the road to HQ and admits he sent Ronin and faked the Alextown report, saying he was following orders. He wants the three of them to hide in Tarasville and tells Neil that demons will overrun the Colonies, which he thinks will bring peace between humans and demons.",
-     "p": 20
+     "p": 19
     },
     {
      "ch": 7,
      "cue": "Hawthorne drew his sword",
      "text": "Fights with a longsword whose Channeling Stone produces a lethal mix of electric and fire magic. Neil attacks him at HQ after finding the Wolfblades gone.",
-     "p": 76
+     "p": 77
     },
     {
      "ch": 7,
      "cue": "He was unmoving on the dirt",
      "text": "Left unconscious and unrecognizable, and then carried off over the shoulder of a demon.",
-     "p": 96
+     "p": 98
     },
     {
      "ch": 8,
@@ -428,7 +428,7 @@
      "ch": 7,
      "cue": "We were specifically trying to see if Winny",
      "text": "Not found among the dead.",
-     "p": 42
+     "p": 41
     }
    ]
   },
@@ -601,7 +601,7 @@
      "ch": 7,
      "cue": "I boarded Gloria at the ruins",
      "text": "Upset by a dead horse in the ruined stable.",
-     "p": 40
+     "p": 39
     }
    ]
   },
@@ -656,7 +656,7 @@
      "ch": 7,
      "cue": "there’s no doubt in my mind that Blackhound",
      "text": "Neil now believes Tom Foolery and Hawthorne sent it.",
-     "p": 18
+     "p": 17
     }
    ]
   },
@@ -984,13 +984,13 @@
      "ch": 7,
      "cue": "a demon in a purple suit",
      "text": "A seven-foot, green-skinned Archdemon in a purple suit with a mouth for a face appears at HQ, spits acid, and carries Hawthorne away.",
-     "p": 103
+     "p": 105
     },
     {
      "ch": 7,
      "cue": "I think what we just saw was the Maw of the Marsh",
      "text": "Pierce’s book calls this demon the Maw of the Marsh. The text doesn’t say whether it is the same demon as Jawman.",
-     "p": 111
+     "p": 113
     },
     {
      "ch": 8,
@@ -1126,13 +1126,13 @@
      "ch": 7,
      "cue": "After about an hour, I could finally see the HQ up ahead",
      "text": "Wrecked: the gate and doors blown out, walls charred, the mess hall caved in, the watchtower toppled into the east wall. Only about a dozen bodies, far fewer than the hundreds who lived there, so the rest of the hunters are missing. Dorms were searched but are mostly intact.",
-     "p": 35
+     "p": 34
     },
     {
      "ch": 7,
      "cue": "the Wolfblades that resided within this headquarters",
      "text": "The demon says the hunters were taken prisoner.",
-     "p": 107
+     "p": 109
     }
    ]
   },
@@ -1246,7 +1246,7 @@
      "ch": 7,
      "cue": "Let’s pay a visit to Alcuin",
      "text": "Neil, Oliver and Pierce decide to go there to ask the Regional Council for help.",
-     "p": 126
+     "p": 128
     }
    ]
   },
@@ -1356,7 +1356,7 @@
      "ch": 7,
      "cue": "Go to Tarasville, Neil",
      "text": "Hawthorne says the demons will not attack Tarasville and tells Neil to wait there.",
-     "p": 32
+     "p": 31
     }
    ]
   },
@@ -1428,13 +1428,13 @@
      "ch": 7,
      "cue": "Where are the rest of the bodies",
      "text": "Most of the hunters at HQ are unaccounted for after the attack.",
-     "p": 41
+     "p": 40
     },
     {
      "ch": 7,
      "cue": "We have taken the Wolfblades that resided",
      "text": "A demon announces they were taken captive and “will never see the light of day ever again.” Pierce points out it means they are alive.",
-     "p": 107
+     "p": 109
     },
     {
      "ch": 8,
@@ -1601,7 +1601,7 @@
      "ch": 7,
      "cue": "Hawthorne’s Channeling Stone allows him",
      "text": "Hawthorne’s stone produces “plasma” magic, a mix of electric and fire.",
-     "p": 78
+     "p": 79
     }
    ]
   },
@@ -1671,9 +1671,9 @@
     },
     {
      "ch": 7,
-     "cue": "I reached my hand, the one holding Chione",
+     "cue": "I reached the hand holding Chione out",
      "text": "Neil drops it as a surrender and later picks it up from the dirt.",
-     "p": 88
+     "p": 90
     }
    ]
   },
@@ -1700,7 +1700,7 @@
      "ch": 7,
      "cue": "pulling a Travel Orb from his pocket",
      "text": "Hawthorne goes to use one to leave, but Neil tackles him first and the orb rolls away.",
-     "p": 91
+     "p": 93
     }
    ]
   },
@@ -1766,7 +1766,7 @@
      "ch": 7,
      "cue": "examining the body of Marley",
      "text": "The second-highest ranking hunter and not much weaker than Neil. A bit of an asshole but not a bad person. His body lies in the middle of HQ.",
-     "p": 66
+     "p": 67
     }
    ]
   },
@@ -1794,7 +1794,7 @@
      "ch": 7,
      "cue": "Like Chase Caliber.” Pierce echoed",
      "text": "Oliver and Pierce hope the Sentinels in Charlemagne might send help.",
-     "p": 124
+     "p": 126
     }
    ]
   },
@@ -1815,7 +1815,7 @@
      "ch": 7,
      "cue": "Pierce was talking to me about something called a Leshy",
      "text": "Also called a Dead Deer: a demon like a zombie deer that stands on two legs and lives in the deep forests of the northwest Colonies. Hunters will run into one eventually.",
-     "p": 12
+     "p": 11
     }
    ]
   },
@@ -1834,7 +1834,7 @@
      "ch": 7,
      "cue": "my very own ‘McMason Mark I!’",
      "text": "Pierce’s homemade rifle, built from scavenged parts. Firearms were banned after demons stole them, and building one is also against the rules.",
-     "p": 59
+     "p": 60
     }
    ]
   },
@@ -1855,7 +1855,7 @@
      "ch": 7,
      "cue": "a rare type of magic typically referred to as “plasma.”",
      "text": "A rare kind of magic, a mix of electric and fire. Very lethal.",
-     "p": 78
+     "p": 79
     }
    ]
   },
@@ -1877,7 +1877,7 @@
      "ch": 7,
      "cue": "I think what we just saw was the Maw of the Marsh",
      "text": "A seven-foot Archdemon in Pierce’s Demonology book, with green skin, three fingers and a face made only of a mouth. It hides in water, leaps out at prey and spits acid. The demon at HQ looks like this.",
-     "p": 111
+     "p": 113
     }
    ]
   },
@@ -2089,35 +2089,35 @@
    "cue": "Speak of the devil",
    "when": "Morning after Tarasville",
    "text": "Hawthorne meets them on the road and urges them to hide in Tarasville.",
-   "p": 20
+   "p": 19
   },
   {
    "ch": 7,
    "cue": "After about an hour, I could finally see the HQ up ahead",
    "when": "Same day",
    "text": "Neil, Oliver and Pierce find the HQ in ruins.",
-   "p": 35
+   "p": 34
   },
   {
    "ch": 7,
    "cue": "Hawthorne drew his sword",
    "when": "Same day",
    "text": "Neil and Hawthorne fight.",
-   "p": 76
+   "p": 77
   },
   {
    "ch": 7,
    "cue": "Something huge hit the ground in front of Hawthorne",
    "when": "Same day",
    "text": "An Archdemon takes Hawthorne and says the Wolfblades are captives.",
-   "p": 103
+   "p": 105
   },
   {
    "ch": 7,
    "cue": "Let’s pay a visit to Alcuin",
    "when": "Same day",
    "text": "Neil, Oliver and Pierce set out for Alcuin.",
-   "p": 126
+   "p": 128
   },
   {
    "ch": 8,
